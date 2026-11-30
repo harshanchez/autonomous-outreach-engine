@@ -1,0 +1,5 @@
+# local-only / temporary
+~$*
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+# Paste the SENT block into the Sent tab (from A2), and the SUPPRESSION block into the Suppression tab (from A2).
+# Batch 1 was emailed by Alok Gotam on 23 Nov 2026. These rows stop the agents and the Gmail script from writing to them again.
+# SENT (draft_id, company_id, contact_id, contact_email, instantly_campaign_id, instantly_lead_id, approved_by, approved_at, sent_at, status, error)
+B1-001	B1-BAYSYS	B1-P-001	utkarsh@baysys.ai			alok.gotam@olbrain.com	2026-11-23T17:31:00+05:30	2026-11-23T17:31:00+05:30	sent
+B1-002	B1-SQYRDS	B1-P-002	nikhil.jain@squareyards.in			alok.gotam@olbrain.com	2026-11-23T17:49:00+05:30	2026-11-23T17:49:00+05:30	sent
+B1-003	B1-CREDGX	B1-P-003	anil.kundu@credgenics.com			alok.gotam@olbrain.com	2026-11-23T17:51:00+05:30	2026-11-23T17:51:00+05:30	sent
+B1-004	B1-SEEDS	B1-P-004	beenata.lawrence@seedsfincap.com			alok.gotam@olbrain.com	2026-11-23T17:54:00+05:30	2026-11-23T17:54:00+05:30	sent
+B1-005	B1-HEROFC	B1-P-005	uma.shankar2@herofincorp.com			alok.gotam@olbrain.com	2026-11-23T17:57:00+05:30	2026-11-23T17:57:00+05:30	sent
+# SUPPRESSION (value, type, reason, added_by, added_at)
+baysys.ai	domain	Batch 1: emailed by Alok on 23 Nov 2026; follow-ups handled by hand	harsh.vijay@olbrain.com	2026-11-25
+squareyards.in	domain	Batch 1: emailed by Alok on 23 Nov 2026; follow-ups handled by hand	harsh.vijay@olbrain.com	2026-11-25
+squareyards.com	domain	Batch 1: Square Yards group; follow-ups handled by hand	harsh.vijay@olbrain.com	2026-11-25
+credgenics.com	domain	Batch 1: emailed by Alok on 23 Nov 2026; follow-ups handled by hand	harsh.vijay@olbrain.com	2026-11-25
+seedsfincap.com	domain	Batch 1: emailed by Alok on 23 Nov 2026; follow-ups handled by hand	harsh.vijay@olbrain.com	2026-11-25
+herofincorp.com	domain	Batch 1: emailed by Alok on 23 Nov 2026; follow-ups handled by hand	harsh.vijay@olbrain.com	2026-11-25

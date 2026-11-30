@@ -1,0 +1,203 @@
+[
+  {
+    "company_name": "Arya.ag",
+    "domain": "arya.ag",
+    "email_domain": "arya.ag",
+    "city": "Noida (Entrackr describes it as New Delhi-based)",
+    "what_they_do": "Integrated grain commerce platform combining post-harvest storage (warehousing), commodity-backed finance and a trading marketplace for farmers, FPOs and agri businesses.",
+    "recent_news": "Jan 2026: raised Rs 725 Cr (~USD 80 Mn) Series D led by GEF Capital Partners, over 70% primary (Entrackr, Inc42, YourStory, Jan 2026). H1 FY26 net profit Rs 31.5 Cr (+39% YoY) on net revenue Rs 300 Cr (+28%); FY25 net revenue ~Rs 447-450 Cr with PAT ~Rs 32-34 Cr. CEO says company aims to be IPO-ready in 18-20 months.",
+    "repetitive_work": ["Warehouse operations and stock/quality reconciliation across storage points", "Loan origination, collateral (warehouse receipt) verification and collections in finance arm", "Commodity trade documentation, invoicing and settlement", "Farmer/FPO onboarding, KYC and support"],
+    "contact_name_full": "Prasanna Rao",
+    "contact_role_check": "Confirmed: quoted as co-founder and CEO in Jan 2026 Series D coverage (Entrepreneur India, Outlook Business).",
+    "flags": "None material. Profitable. Note minor variation in FY25 figures across sources; quote Series D and H1 FY26 numbers instead. Lending arm is RBI-regulated NBFC territory - avoid compliance claims.",
+    "out_of_profile": false,
+    "suggested_hook": "Congratulations on the Rs 725 crore Series D led by GEF Capital in January, and on 39% profit growth in H1 FY26 as Arya.ag works towards IPO readiness.",
+    "research_sources": [
+      "https://entrackr.com/news/agritech-firm-aryaag-raises-over-80-mn-in-series-d-from-gef-capital-10965656",
+      "https://inc42.com/?p=543813",
+      "https://yourstory.com/2026/01/agritech-startup-aryaag-raises-725-crore-series-d-funding",
+      "https://inc42.com/startups/how-arya-ag-forged-a-profitable-agritech-stack-from-credit-to-marketplace",
+      "https://www.outlookbusiness.com/start-up/investors/aryaag-raises-725-cr-from-gef-capital-to-scale-climate-smart-grain-commerce"
+    ]
+  },
+  {
+    "company_name": "O2 Power",
+    "domain": "o2power.in (not verified by fetch)",
+    "email_domain": "o2power.in (unverified; post-acquisition staff may use jsw.in)",
+    "city": "Gurugram",
+    "what_they_do": "Renewable energy platform (4.7 GW utility-scale and C&I solar/wind/hybrid) now owned by JSW Neo Energy.",
+    "recent_news": "Apr 9, 2025: JSW Neo Energy (wholly owned by JSW Energy) completed acquisition of O2 Power's 4.7 GW platform at enterprise value ~Rs 12,468 Cr; EQT (51%) and Temasek (49%) exited (pv-magazine India, Outlook Business, Mint, Apr 2025).",
+    "repetitive_work": ["Plant performance monitoring and generation reporting", "Land, permitting and regulatory documentation for projects", "Vendor/EPC procurement and invoice processing", "Power purchase agreement billing and receivables"],
+    "contact_name_full": "Peeyush Mohit",
+    "contact_role_check": "Unconfirmed. Named as co-founder (ex-ReNew) in Mint's Dec 2024 deal coverage; no source found on his role after JSW completed the acquisition in April 2025. He may have exited.",
+    "flags": "Acquired by JSW Energy group in April 2025; decisions now sit with JSW. Founder's current role unknown.",
+    "out_of_profile": true,
+    "suggested_hook": "Do not send. If needed: 'The integration of O2 Power's 4.7 GW platform into JSW Neo Energy since April 2025...' - but decision-making now sits with JSW.",
+    "research_sources": [
+      "https://pv-magazine-india.com/2025/04/09/jsw-energy-completes-acquisition-of-o2-power",
+      "https://www.outlookbusiness.com/industry/jsw-neo-energy-completes-acquisition-of-47-gw-renewable-energy-platform-from-o2-power",
+      "https://www.magzter.com/en/stories/newspaper/Mint-New-Delhi/JSW-NEO-TO-ACQUIRE-O2-POWER-EQT-AND-TEMASEK-TO-EXIT"
+    ]
+  },
+  {
+    "company_name": "IntrCity SmartBus",
+    "domain": "intrcity.com",
+    "email_domain": "intrcity.com (unverified; parent Stelling Technologies also runs railyatri.in, which some staff may use)",
+    "city": "Noida (Delhi NCR)",
+    "what_they_do": "Branded intercity bus service operating on an asset-light partner-fleet model, plus the RailYatri train travel app (parent: Stelling Technologies).",
+    "recent_news": "Oct 2025: raised Rs 250 Cr Series D led by A91 Partners (~USD 30 Mn at ~USD 140 Mn valuation per TechCrunch). Revenue rose to ~Rs 500 Cr in FY25 from ~Rs 300 Cr (Inc42); targets >Rs 700 Cr in FY26 and Rs 1,000 Cr within 18-24 months; plans to double fleet.",
+    "repetitive_work": ["Customer support for bookings, cancellations and refunds", "Bus partner (operator) onboarding, settlements and payouts", "Fleet/trip compliance, safety checks and incident reporting", "Pricing and inventory updates across routes"],
+    "contact_name_full": "Manish Rathi",
+    "contact_role_check": "Confirmed as co-founder and CEO in Oct 2025 Series D coverage (TechCrunch, Inc42).",
+    "flags": "None found. Revenue figures differ slightly between TechCrunch and Inc42; use 'about Rs 500 crore'. Bus sector carries safety-incident risk - not searched in depth.",
+    "out_of_profile": false,
+    "suggested_hook": "Congratulations on the Rs 250 crore Series D led by A91 Partners last October, with revenue reaching about Rs 500 crore in FY25 and a plan to double the fleet.",
+    "research_sources": [
+      "https://techcrunch.com/2025/10/29/intrcity-smartbus-lands-30m-at-140m-valuation-to-deepen-its-grip-on-indias-intercity-travel-market/",
+      "https://inc42.com/buzz/intrcity-raises-inr-250-cr-to-expand-bus-network",
+      "https://india.entrepreneur.com/news-and-trends/intrcity-smartbus-secures-rs250cr-to-scale-inter-city-bus/498972"
+    ]
+  },
+  {
+    "company_name": "Footprints Preschool and Daycare",
+    "domain": "footprintseducation.in",
+    "email_domain": "footprintseducation.in",
+    "city": "Delhi NCR (described as Delhi-based; corporate office location not verified)",
+    "what_they_do": "Chain of preschool and full-day childcare centres with CCTV live-viewing and a parent app, across 25+ Indian cities.",
+    "recent_news": "May 2025: raised USD 7.5 Mn (~Rs 60-64 Cr) Series A led by Tanglin Venture Partners (Entrackr, YourStory, May 2025). Aug 2025: 188 centres across 25 cities (YourStory). Company release (Jul 2025, ANI - paid, low reliability) targets 325 centres by end-2026. Sep 2026: new Bengaluru centre at RMZ Eco World (press release).",
+    "repetitive_work": ["Admissions enquiries, parent follow-ups and fee collection", "Centre staff rostering, attendance and compliance documentation", "Daily parent communication and activity reports", "Franchise/new centre onboarding and audits"],
+    "contact_name_full": "Purvesh Sharma",
+    "contact_role_check": "Confirmed: named Co-founder and COO in Sep 2026 Bengaluru centre announcement; company About page lists him as COO.",
+    "flags": "Centre counts vary by source (175-190+); 325-centre target may not be met - avoid quoting it. Childcare is a safety-sensitive sector.",
+    "out_of_profile": false,
+    "suggested_hook": "Since the USD 7.5 million Series A from Tanglin in May 2025, Footprints has grown to roughly 190 centres and keeps opening new ones, most recently in Bengaluru in September.",
+    "research_sources": [
+      "https://entrackr.com/snippets/tanglin-leads-75-mn-round-in-footprints-preschool-daycare-9048497",
+      "https://yourstory.com/2025/05/footprints-preschool-daycare-raises-75m-from-tanglin-venture-partners",
+      "https://yourstory.com/2025/08/pre-school-chain-footprints-childcare-daycare-facilities",
+      "https://yourstory.com/2026/09/footprints-preschool-daycare-expands-bengaluru-presence-new-centre-rmz-eco-world-bellandur",
+      "https://www.tribuneindia.com/news/business/footprints-expands-in-mumbai-with-new-centre-targets-325-centres-by-end-of-2026",
+      "https://www.footprintseducation.in/aboutus"
+    ]
+  },
+  {
+    "company_name": "University Living",
+    "domain": "universityliving.com",
+    "email_domain": "universityliving.com",
+    "city": "Noida (Delhi NCR)",
+    "what_they_do": "Global student accommodation marketplace that helps international students book housing abroad, with added student-mobility services.",
+    "recent_news": "FY25 revenue Rs 85.2 Cr, up 63.2% from Rs 52.2 Cr in FY24, net loss Rs 7.8 Cr (Inc42 company page; its summary box shows conflicting numbers). Company says it targets an Indian stock market listing by 2030 (Outlook Business). Gross booking value reported at ~USD 400 Mn (undated Bizz Buzz).",
+    "repetitive_work": ["Student booking support and property availability checks across countries", "Partner/property onboarding and listing updates", "Commission reconciliation and invoicing with accommodation providers", "Lead qualification and follow-ups for student enquiries"],
+    "contact_name_full": "Mayank Maheshwari",
+    "contact_role_check": "Co-founder and COO per company materials and Inc42; no 2026-dated confirmation found. Saurabh Arora is Founder & CEO.",
+    "flags": "FY25 net loss Rs 7.8 Cr (small); Inc42 figures internally inconsistent - prefer the growth % and IPO goal over exact numbers. No recent funding round.",
+    "out_of_profile": false,
+    "suggested_hook": "University Living grew revenue about 63% to Rs 85 crore in FY25 and has set a goal of listing in India by 2030.",
+    "research_sources": [
+      "https://inc42.com/company/university-living/financials/",
+      "https://www.outlookbusiness.com/corporate/university-living-aims-to-make-its-market-debut-by-2030",
+      "https://www.bizzbuzz.news/industry/startups/university-living-scales-up-as-a-global-student-mobility-platform-1386513",
+      "https://www.universityliving.com/about"
+    ]
+  },
+  {
+    "company_name": "Smart Joules",
+    "domain": "smartjoules.co.in (smartjoules.in redirects here)",
+    "email_domain": "smartjoules.co.in (unverified)",
+    "city": "New Delhi (Okhla Phase III)",
+    "what_they_do": "Energy-efficiency-as-a-service company that retrofits and runs cooling/HVAC systems for hospitals, commercial buildings and factories under shared-savings contracts, using its DeJoule building optimisation platform.",
+    "recent_news": "Dec 2025: raised USD 10 Mn Series B led by SBI Ventures (SVL SME Neev II Fund) with Waaree and Spectrum Impact; funds for manufacturing, building automation and district cooling (YourStory, Inc42, Dec 2025). FY24 operating revenue Rs 49 Cr (+29%), small net loss Rs 91 lakh.",
+    "repetitive_work": ["Energy savings measurement and monthly client billing/reconciliation", "Field service tickets and maintenance scheduling across client sites", "Project procurement and vendor invoice processing", "Client reporting on savings and sustainability metrics"],
+    "contact_name_full": "Arjun P. Gupta",
+    "contact_role_check": "Listed as Founder & CEO in Dec 2025 Series B coverage (Entrepreneur India).",
+    "flags": "Has its own AI/IoT platform (DeJoule) - adjacent to automation, so pitch must target back-office/ops work, not building automation. Core business is energy services, not AI software. FY25 financials not disclosed.",
+    "out_of_profile": false,
+    "suggested_hook": "Congratulations on the USD 10 million Series B led by SBI Ventures in December, which will fund manufacturing, building automation and district cooling.",
+    "research_sources": [
+      "https://yourstory.com/2025/12/smart-joules-raises-10m-series-b-funding",
+      "https://inc42.com/?p=541599",
+      "https://india.entrepreneur.com/news-and-trends/smart-joules-raises-usd-10-mn-in-series-b-round-to-expand/500680",
+      "https://www.cbinsights.com/investor/smart-joules"
+    ]
+  },
+  {
+    "company_name": "INDmoney",
+    "domain": "indmoney.com",
+    "email_domain": "indmoney.com",
+    "city": "Gurugram",
+    "what_they_do": "Investment app for Indian and US stocks, mutual funds and fixed deposits, plus personal finance tracking (Finzoom Investment Advisors / INDstocks).",
+    "recent_news": "FY25 operating revenue up 2.3x to Rs 164 Cr from Rs 70 Cr; total revenue Rs 214 Cr (+67%) (Entrackr, reported ~Jan 2026). April 2026: Fi's US stocks users migrated to INDmoney (company blog - low reliability).",
+    "repetitive_work": ["Customer KYC, account opening and support queries", "Regulatory reporting and compliance checks (SEBI/IFSC)", "Payments, forex remittance and reconciliation for US stock investing", "Grievance handling and dispute resolution"],
+    "contact_name_full": "Ashish Kashyap",
+    "contact_role_check": "Founder & CEO per Inc42 and recent coverage; no change reported.",
+    "flags": "Losses widened to ~Rs 76 Cr in FY25; no new primary funding since USD 75 Mn Series D (Jan 2022). Avoid mentioning losses/funding. Regulated fintech - avoid compliance promises.",
+    "out_of_profile": false,
+    "suggested_hook": "INDmoney grew operating revenue 2.3x to Rs 164 crore in FY25, and this year it also took on Fi's US stocks investors.",
+    "research_sources": [
+      "https://entrackr.com/news/indmoneys-revenue-jumps-23x-to-rs-164-cr-in-fy25-10965136",
+      "https://www.newsbytesapp.com/news/business/indmoneys-revenue-nearly-triples-but-losses-grow-to-rs76cr/tldr",
+      "https://www.indmoney.com/blog/us-stocks/your-fi-us-stocks-are-moving-to-indmoney-heres-your-simple-guide",
+      "https://inc42.com/company/indmoney/overview"
+    ]
+  },
+  {
+    "company_name": "Farmley",
+    "domain": "farmley.com",
+    "email_domain": "farmley.com",
+    "city": "Noida",
+    "what_they_do": "Healthy snacking brand selling dry fruits, makhana and nut-based snacks through D2C, quick commerce, modern trade and offline retail, with B2B sourcing roots.",
+    "recent_news": "May 12, 2025: raised USD 40 Mn Series C led by L Catterton with DSG Consumer Partners (Entrackr, Inc42). FY25 revenue from operations Rs 394 Cr, up 71% from Rs 230 Cr; net loss narrowed 15% to Rs 22.5 Cr (Entrackr/Inc42 from RoC filings, late 2025). Targets Rs 600-700 Cr in FY26 (Outlook Business).",
+    "repetitive_work": ["Distributor and retailer order processing and invoicing", "Procurement and quality checks on raw nuts/dry fruits from farmers", "Inventory and supply planning across channels/quick commerce", "Marketplace listing, claims and payment reconciliation"],
+    "contact_name_full": "Akash Sharma",
+    "contact_role_check": "Co-founder & CEO per Series C coverage and Inc42 people page; no change found.",
+    "flags": "Still loss-making (Rs 22.5 Cr FY25) - do not mention. None else found.",
+    "out_of_profile": false,
+    "suggested_hook": "Farmley's revenue grew 71% to Rs 394 crore in FY25 after the USD 40 million Series C from L Catterton, with a target of Rs 600-700 crore this year.",
+    "research_sources": [
+      "https://entrackr.com/news/farmley-raises-40-mn-in-series-c-round-led-by-l-catterton-9059167",
+      "https://entrackr.com/fintrackr/farmley-nears-rs-400-cr-revenue-in-fy25-losses-under-control-10947441",
+      "https://inc42.com/buzz/farmley-fy25-loss-narrows-revenue-soars-71-to-inr-394-cr",
+      "https://www.outlookbusiness.com/corporate/healthy-snacking-brand-farmley-aims-to-double-revenue-to-600-700-cr-in-fy26"
+    ]
+  },
+  {
+    "company_name": "Emoha Elder Care",
+    "domain": "emoha.com",
+    "email_domain": "emoha.com (unverified; parent is Age Care Labs)",
+    "city": "Gurugram",
+    "what_they_do": "Elder care platform offering home healthcare, emergency response, companionship and community programmes for seniors; parent Age Care Labs also runs Epoch Elder Care.",
+    "recent_news": "Jul 2, 2026: parent Age Care Labs raised Rs 85 Cr (~USD 9 Mn) Series B1 (part of planned Rs 250 Cr Series B) with Shrem Group, Rainmatter, Pegasus Finvest; launched Shremoha, a premium senior independent living platform with Shrem Group (Entrepreneur India, YourStory, Jul 2026). FY25 revenue ~Rs 68-74 Cr.",
+    "repetitive_work": ["Caregiver/nurse scheduling and visit documentation", "Member onboarding, care plans and health record updates", "24x7 helpline and emergency call logging/follow-up", "Subscription billing and renewals"],
+    "contact_name_full": "Saumyajit Roy",
+    "contact_role_check": "Confirmed: Co-founder and CEO of Emoha in Jul 2026 funding coverage.",
+    "flags": "Loss-making (FY25 net loss ~Rs 36.7 Cr per aggregator, provisional) - do not mention. Shrem Group is an investor/partner, not acquirer.",
+    "out_of_profile": false,
+    "suggested_hook": "Congratulations on Age Care Labs' Rs 85 crore Series B1 in July and on launching Shremoha with Shrem Group.",
+    "research_sources": [
+      "https://india.entrepreneur.com/business-news/age-care-labs-secures-85-crore-launches-senior-living-venture",
+      "https://yourstory.com/2026/07/age-care-labs-raises-85-crore-to-expand-elder-care-platform",
+      "https://www.indianstartuptimes.com/?p=23702",
+      "https://inc42.com/company/emoha-elder-care/"
+    ]
+  },
+  {
+    "company_name": "WedMeGood",
+    "domain": "wedmegood.com",
+    "email_domain": "wedmegood.com",
+    "city": "Gurugram",
+    "what_they_do": "Wedding planning platform connecting couples with wedding vendors (venues, photographers, makeup, decor) and selling vendor listings/advertising, plus planning services.",
+    "recent_news": "Dec 2025: WedMeGood Annual Wedding Industry Report 2025-26 - wedding spending on the platform up 8% in 2025, average budget ~Rs 39.5 lakh (from Rs 36.5 lakh); over 60% of Rs 1 Cr+ weddings were destination weddings (company report, quoted via PTI). FY25 revenue Rs 34-45 Cr (aggregators, conflicting).",
+    "repetitive_work": ["Vendor onboarding, listing verification and profile updates", "Inbound lead routing from couples to vendors and follow-ups", "Vendor subscription sales, renewals and billing", "Customer support for couples and vendors"],
+    "contact_name_full": "Anand Shahani",
+    "contact_role_check": "Correct surname is Shahani (not Shah). Listed as Co-founder & CEO on Crunchbase/Inc42; co-founder Mehak Shahani is the public spokesperson in 2025. No 2026-dated confirmation found.",
+    "flags": "No funding since USD 2.6 Mn Series A (2019); revenue figures unreliable. No layoffs/trouble found.",
+    "out_of_profile": false,
+    "suggested_hook": "Your 2025-26 wedding industry report showed spending on WedMeGood up 8% to about Rs 39.5 lakh per wedding, with over 60% of Rs 1 crore-plus weddings now destination events.",
+    "research_sources": [
+      "https://www.wedmegood.com/blog/wedmegood-annual-wedding-industry-report-2025-2026",
+      "https://www.inventiva.co.in/?p=311830",
+      "https://www.crunchbase.com/organization/wedmegood",
+      "https://inc42.com/company/wedmegood/people/"
+    ]
+  }
+]

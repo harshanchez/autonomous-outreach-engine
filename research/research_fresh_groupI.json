@@ -1,0 +1,102 @@
+{
+  "researched_on": "2026-11-28",
+  "progcap": {
+    "company_name": "Progcap (Desiderata Impact Ventures Pvt Ltd; lending NBFC subsidiary Progfin Private Limited), New Delhi",
+    "what_they_do": "Progcap is a digital supply-chain and working-capital lending platform for small retailers and distributors in tier 2-4 India. It finances them through brand/anchor partnerships, and its RBI-registered NBFC Progfin (lending since Oct 2022) provides invoice-based dealer financing (62% of AUM) and unsecured working capital term loans (38%).",
+    "recent_news": [
+      {"date": "2026-10-06", "source": "ICRA rating rationale (high reliability)", "item": "[ICRA]BBB+ (Stable)/A2 reaffirmed. Consolidated AUM Rs 2,201 cr at 30 Jun 2026 (Rs 2,488 cr at 31 Mar 2026), 93% AUM CAGR FY2023-FY2026. First consolidated net profit in FY2026 (PAT Rs 13 cr, RoMA 0.5%) after a Rs 6 cr loss in FY2025. Net worth Rs 762 cr, about Rs 800 cr equity raised since inception (Peak XV, Google). More than 11,000 active borrowers and more than 130 anchor partners. Top-10 anchor share fell from 51% to 33% of AUM between Mar and Jun 2026. 90+ dpd rose to 2.3% (from 1.5%)."},
+      {"date": "2026-11-17", "source": "ICRA (high reliability)", "item": "CP (Rs 130 cr) and NCD (Rs 70 cr) ratings were withdrawn because nothing is outstanding against them. Rs 1,105 cr of NCDs and Rs 350 cr of bank lines remain rated BBB+. Several 10-11.15% NCDs were issued between Sep 2025 and Mar 2026."},
+      {"date": "2026-06-28", "source": "PTI via Outlook Business (high reliability)", "item": "Plans to raise USD 40-45M of equity in FY28 with single-digit dilution (co-founder Himanshu Chandra). Has more than 30,000 borrowers in 500 cities, an average ticket of Rs 10 lakh, 10 industries and 128 anchor brands. ProgShakti has enabled more than Rs 10,000 cr of credit to women entrepreneurs, and women are 17% of the portfolio, growing 40% YoY."},
+      {"date": "2026-08", "source": "YourStory HerStory feature (medium)", "item": "ProgShakti: about 800 women formally onboarded and certified, against a target of 10,000."},
+      {"date": "2025 (FY25 results coverage)", "source": "PTI / YourStory / Outlook Business", "item": "Ended FY25 with about Rs 2,000 cr AUM and targeted Rs 3,000 cr AUM by Mar 2026. Actual Mar 2026 AUM per ICRA was Rs 2,488 cr, below that target."}
+    ],
+    "employee_band": "501-1000 (Prospeo range; LeadIQ estimates about 517 employees as of Dec 2025). Both are aggregator figures, so reliability is medium.",
+    "contact_name_full": "Kapil Dev (not Kapil Singh)",
+    "contact_role_check": "TheOrg's Progcap org chart lists 'Kapil Dev - Chief Operating Officer' (the page footer says 2026, but there is no dated update), and its bio text says 'Head of Operations and Controls at Progcap since February 2022'. RocketReach also describes Kapil Dev as COO at Progcap, with prior roles at RattanIndia Finance and ORIX Auto Infrastructure. The work email prefix kapil.dev@ matches. No source links any 'Kapil Singh' to Progcap, so Apollo's surname is very likely wrong. No first-party Progcap page or dated 2026 press item confirms the COO title. He has held the operations role since Feb 2022, but the COO title in 2026 is supported only by aggregators (medium confidence).",
+    "flags": [
+      "AUM fell about 11.5% in Q1 FY27 (Rs 2,488 cr to Rs 2,201 cr, Mar to Jun 2026), and 90+ dpd rose from 1.5% to 2.3% (ICRA, Oct 2026). Avoid congratulating them on growth.",
+      "Missed its public FY26 target of Rs 3,000 cr AUM (reached Rs 2,488 cr).",
+      "Profitability is thin: first consolidated profit in FY2026 at RoMA 0.5%, with high opex including ESOP costs. ICRA says the company needs fresh capital in the near to medium term, and the equity raise is planned only for FY28.",
+      "BBB+ rating, with NCD borrowing at 10-11% coupons, so funding costs are high.",
+      "The COO title is confirmed only by aggregators. The surname conflict (Singh vs Dev) is resolved toward Dev.",
+      "The Nov 2026 ICRA withdrawal is benign (nothing outstanding on the withdrawn instruments) and is not a downgrade."
+    ],
+    "suggested_hook": "Progcap now serves 11,000+ active retailer borrowers through 130+ anchor brands, and anchor concentration dropped from 51% to 33% of AUM in a single quarter (ICRA, Oct 2026). Spreading the book across many more small dealers raises the operations load on onboarding, collections calls and early-delinquency follow-up, especially with 90+ dpd moving from 1.5% to 2.3%. That makes it a fit for an ops-automation and call-intelligence pitch to the COO.",
+    "research_sources": [
+      "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/146166 (ICRA rationale, 6 Oct 2026)",
+      "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/146948 (ICRA withdrawal, 17 Nov 2026)",
+      "https://www.outlookbusiness.com/corporate/progcap-looks-to-raise-45-mn-equity-capital-in-fy28 (PTI, 28 Jun 2026)",
+      "https://yourstory.com/herstory/2026/08/how-progcaps-progshakti-bridging-the-credit-gap-women-entrepreneurs",
+      "https://www.outlookbusiness.com/corporate/progcap-aims-3000-cr-aum-loan-sanction-of-5200-cr-by-fiscal-end",
+      "https://theorg.com/org/progcap/org-chart/kapil-dev",
+      "https://rocketreach.co/kapil-dev-email_36863192",
+      "https://leadiq.com/c/progcap/5d8c809e408f0cc3d90c552c",
+      "https://prospeo.io/c/progcap-revenue"
+    ]
+  },
+  "finagg": {
+    "company_name": "FINAGG Technologies Pvt Ltd (FinAGG), Noida",
+    "contact_name_full": "Nipun Kohli (co-founder and CEO per Preqin, Indian Startup Times Oct 2026, and CB Insights 'Founder - Current'; no first-party page checked confirms the CEO title)",
+    "domain": "finagg.in (not finagg.com: no evidence that finagg.com belongs to the company)",
+    "email_pattern_evidence": [
+      {"address": "hello@finagg.in", "context": "general contact", "url": "https://www.finagg.in/contactus"},
+      {"address": "pno@finagg.in", "context": "Principal Nodal Officer, Abhinav Goyal (role address, not a name pattern)", "url": "https://www.finagg.in/contactus"},
+      {"address": "gro@finagg.in / grievance@finagg.in", "context": "Grievance Redressal Officer, Neeraj Singh Bhadauria (role addresses)", "url": "https://www.finagg.in/contactus"},
+      {"address": "careers@finagg.in", "context": "hiring page", "url": "https://finagg.in/hiring"},
+      {"address": "partner@finagg.in", "context": "partner onboarding", "url": "https://www.finagg.in/onboard"},
+      {"note": "No personal (name-based) employee address was found on the website, in job posts, in press coverage or on aggregator pages. The person-level pattern is therefore unknown, and every address above is a role inbox."}
+    ],
+    "email_guess": "nipun@finagg.in (alternative: nipun.kohli@finagg.in)",
+    "email_confidence": "low. Only the domain is confirmed. The first-name format is chosen only because it is common for founders at small Indian fintechs, with no direct evidence. No published personal address for Nipun Kohli was found.",
+    "research_sources": [
+      "https://www.finagg.in/contactus",
+      "https://finagg.in/hiring",
+      "https://www.finagg.in/onboard",
+      "https://preqin.com/data/profile/asset/finagg-technologies-pvt-/506933",
+      "https://www.indianstartuptimes.com/startup-deep-dive/finagg-deep-dive/",
+      "https://www.cbinsights.com/company/finagg-technologies/people"
+    ]
+  },
+  "manipal_fintech": {
+    "company_name": "Manipal Fintech Pvt Ltd (formerly SahiBandhu Fintech Services Pvt Ltd; rebrand announced Apr 2025; Manipal group company)",
+    "contact_name_full": "Puja Abhishek Singh, Chief Executive Officer (listed on manipalfintech.com/team-members; quoted as 'Puja Singh, CEO' in the rebrand press release and in Beyond Bullion event coverage)",
+    "domain": "manipalfintech.com (the group also uses manipalgroup.info; the old domain was sahibandhu.com)",
+    "email_pattern_evidence": [
+      {"address": "support@manipalfintech.com", "context": "footer 'Mail Us'", "url": "https://manipalfintech.com/contact-us"},
+      {"address": "customer.care@manipalfintech.com, team.lead@manipalfintech.com, escalation@manipalfintech.com", "context": "grievance levels 1-3 (role addresses; note the dot-separated style)", "url": "https://manipalfintech.com/grievance-redressal"},
+      {"address": "mandar.godbole@manipalgroup.info", "context": "registered company email of the legal entity SahiBandhu Fintech Services Pvt Ltd (CIN U72900KA2022PTC157782), so a real firstname.lastname example on the group domain", "url": "https://www.tofler.in/sahibandhu-fintech-services-private-limited/company/U72900KA2022PTC157782"},
+      {"note": "Prospeo reports firstname.lastname@manipalgroup.info as 88.5% of addresses for Manipal Technologies, which lists manipalfintech.com among its sites. This is an aggregator inference. No name-based @manipalfintech.com address was found."}
+    ],
+    "email_guess": "puja.singh@manipalfintech.com (alternatives: puja.singh@manipalgroup.info, puja@manipalfintech.com)",
+    "email_confidence": "low. The firstname.lastname pattern is evidenced only on the group domain manipalgroup.info (one registry example plus an aggregator statistic). It is unconfirmed whether executives use manipalfintech.com or manipalgroup.info, and whether her surname is rendered as 'singh' or 'abhishek'. No published personal address was found.",
+    "research_sources": [
+      "https://manipalfintech.com/team-members",
+      "https://manipalfintech.com/contact-us",
+      "https://manipalfintech.com/grievance-redressal",
+      "https://www.tofler.in/sahibandhu-fintech-services-private-limited/company/U72900KA2022PTC157782",
+      "https://prospeo.io/c/manipal-technologies-limited",
+      "https://www.mediainfoline.com/brand/sahibandhu-rebrands-to-manipal-fintech-amid-surge-in-gold-backed-credit-demand"
+    ]
+  },
+  "abhiyan_capital": {
+    "company_name": "Abhiyan Capital (India) Pvt Ltd (formerly Dowell Fiscal Services Pvt Ltd), Gurugram. The website states 46 branches in 5 states.",
+    "contact_name_full": "Arvind Hali, Founder and Managing Director (listed on abhiyancapital.com/leadership; formerly MD and CEO of Motilal Oswal Home Finance per MarketScreener)",
+    "domain": "abhiyancapital.com",
+    "email_pattern_evidence": [
+      {"address": "ankita.chaudhary@abhiyancapital.com", "context": "resume contact in an Abhiyan Capital software developer job post dated 29 Mar 2026. This is a real firstname.lastname example, though from a third-party job blog (medium reliability).", "url": "https://techrecruitprojobs.blogspot.com/2026/03/hiring-software-developer-fresher-or-1.html"},
+      {"address": "Contactus@abhiyancapital.com", "context": "general contact (role address)", "url": "https://www.abhiyancapital.com/contact"},
+      {"address": "pno@abhiyancapital.com", "context": "Nodal Officer Vikas Rana (role address; the site's mailto link has a typo, '.com.com')", "url": "https://www.abhiyancapital.com/grievances"}
+    ],
+    "email_guess": "arvind.hali@abhiyancapital.com",
+    "email_confidence": "medium. One real firstname.lastname example on the domain, from a 2026 job post. Founders sometimes use a first-name-only address instead (arvind@abhiyancapital.com), so that is the fallback. No published personal address for Arvind Hali was found.",
+    "research_sources": [
+      "https://www.abhiyancapital.com",
+      "https://www.abhiyancapital.com/leadership",
+      "https://www.abhiyancapital.com/management",
+      "https://www.abhiyancapital.com/contact",
+      "https://www.abhiyancapital.com/grievances",
+      "https://techrecruitprojobs.blogspot.com/2026/03/hiring-software-developer-fresher-or-1.html",
+      "https://marketscreener.com/insider/ARVIND-HALI-A1C736/experience"
+    ]
+  }
+}

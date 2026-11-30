@@ -1,0 +1,219 @@
+[
+  {
+    "company_name": "Urban Company",
+    "city": "Gurugram",
+    "what_they_do": "Listed app-based marketplace for at-home services (beauty, cleaning, repairs, appliance servicing) plus InstaHelp on-demand domestic help, delivered through trained independent service partners.",
+    "recent_news": "Q2 FY27 (announced 16 Oct 2026): revenue from operations up ~41% YoY to ~Rs 537 Cr; net transaction value up 39% to Rs 1,432 Cr; board approved a fundraise of up to Rs 2,500 Cr. Listed on NSE/BSE 17 Sep 2025 at ~58% premium after IPO subscribed ~103x (~Rs 1,900 Cr raised).",
+    "repetitive_work": [
+      "Customer support: booking changes, reschedules, refunds and complaint triage at high volume",
+      "Partner operations: onboarding, document/KYC verification, training scheduling, payouts and rating disputes",
+      "Demand-supply scheduling and slot allocation across cities",
+      "Finance ops: partner settlements, reconciliation, GST invoicing"
+    ],
+    "contact_role_check": "Abhiraj Singh Bhal is Co-founder, CEO & MD per IPO coverage (Sep 2025) and Q2 FY27 coverage; no reports of change in 2026. Likely current.",
+    "flags": "Avoid: Q2 FY27 consolidated net loss widened to ~Rs 182.5 Cr (vs Rs 59.3 Cr) driven by InstaHelp investment; shares fell ~9.5% on results. Recurring partner protests and criticism of pay/penalty policies, and InstaHelp worker-condition coverage (BOOM, Outlook Business). Do not reference losses, protests or InstaHelp labour issues.",
+    "suggested_hook": "With net transaction value up 39% to Rs 1,432 Cr in Q2 FY27 and orders scaling fast, the volume of bookings, partner onboarding and support tickets your teams handle is growing just as quickly.",
+    "research_sources": [
+      "https://inc42.com/buzz/urban-company-q2-loss-widens-over-3x-yoy-to-%E2%82%B9182-5-cr-revenue-up-41/ (Inc42, Oct 2026)",
+      "https://www.freepressjournal.in/business/urban-company-q2-revenue-jumps-41-to-537-crore-board-approves-2500-crore-fundraise (FPJ, Oct 2026)",
+      "https://www.business-standard.com/markets/news/urban-company-surges-62-on-market-debut-125091701138_1.html (Business Standard, 17 Sep 2025)",
+      "https://techcrunch.com/2025/09/16/indias-urban-company-soars-58-above-ipo-price-in-years-most-subscribed-offering (TechCrunch, Sep 2025)",
+      "https://inc42.com/buzz/amid-partner-protests-urban-company-ceo-backs-policies-claims-pre-tax-profitability-in-q1 (Inc42, red-flag context)"
+    ]
+  },
+  {
+    "company_name": "Spinny",
+    "city": "Gurugram",
+    "what_they_do": "Full-stack used-car platform that buys, refurbishes, sells and finances pre-owned cars online and through car hubs (parent: Valuedrive Technologies).",
+    "recent_news": "Filed confidential pre-DRHP with SEBI on 22 Sep 2026 for a ~Rs 2,500-3,000 Cr IPO targeting a 2027 listing (YourStory/Inc42, Sep 2026); bankers Kotak, Citi, Morgan Stanley, 360 ONE. FY25 operating revenue up 25% to Rs 4,656 Cr, loss cut 28% to Rs 424 Cr (Inc42). FY26 revenue reported ~Rs 6,000 Cr (unaudited estimate).",
+    "repetitive_work": [
+      "Vehicle inspection reports, documentation and RC/ownership transfer paperwork",
+      "Inbound lead qualification and test-drive/appointment scheduling",
+      "Loan (NBFC arm) application processing, KYC and document checks",
+      "Customer support for post-sale warranty, service and refund queries"
+    ],
+    "contact_role_check": "Niraj Singh is Founder & CEO per 2025-2026 funding and IPO coverage; no change reported. Likely current.",
+    "flags": "Mild: latest private round (Fidelity/Accel, ~$170M) reportedly at ~$1.5B valuation, slightly below earlier $1.7-1.8B; FY25 growth (25%) fell short of stated 35-40% target. Company is in SEBI quiet-period phase, so avoid IPO valuation talk. No layoffs/regulatory issues found.",
+    "suggested_hook": "As Spinny prepares for its 2027 listing after the September 2026 confidential filing, every inspection report, RC transfer and loan file needs to be consistent and audit-ready at scale.",
+    "research_sources": [
+      "https://yourstory.com/2026/09/spinny-files-ipo-eyes-3000-crore (YourStory, Sep 2026)",
+      "https://inc42.com/buzz/spinny-confidentially-files-ipo-papers-eyes-up-to-%e2%82%b93000-cr-issue/ (Inc42, Sep 2026)",
+      "https://www.chittorgarh.com/news-detail/ipo/upcoming-ipo/spinny-ipo/2707/ (filing date 22 Sep 2026)",
+      "https://inc42.com/buzz/spinny-cuts-fy25-loss-by-28-to-inr-424-cr-on-strong-revenue-growth/ (Inc42, FY25 results)",
+      "https://www.businesstoday.in/markets/ipo-corner/story/spinny-ipo-used-car-platform-eyes-stock-market-debut-in-2027-taps-bankers-to-launch-ipo-547394-2026-08-05 (Business Today, 5 Aug 2026)"
+    ]
+  },
+  {
+    "company_name": "TBO Tek (TBO.com)",
+    "city": "Gurugram",
+    "what_they_do": "Listed B2B travel distribution platform connecting hotels, airlines and other suppliers with travel agents and resellers worldwide; owns US luxury wholesaler Classic Vacations.",
+    "recent_news": "Q2 FY27 (declared 2 Nov 2026): net profit up ~12.5% YoY to ~Rs 76 Cr; operating revenue up ~53% to ~Rs 866 Cr; GTV up 16% and adjusted EBITDA up 27%; Europe and APAC each grew >30%. Acquisition of Classic Vacations for up to $125M effective 1 Oct 2025 (Skift, Business Today).",
+    "repetitive_work": [
+      "Booking operations: amendments, cancellations and supplier confirmations",
+      "Agent/partner support desks across time zones",
+      "Supplier contracting and rate/inventory loading",
+      "Finance: multi-currency reconciliation, agent credit control and collections"
+    ],
+    "contact_role_check": "Ankush Nijhawan is Co-founder and Joint Managing Director, quoted in Classic Vacations deal coverage (Sep 2025); no reported change in 2026. Likely current (title is Joint MD, not CEO).",
+    "flags": "Q2 FY27 included an Rs 8.1 Cr exceptional loss and a reported Rs 222.16 Mn (~Rs 22.2 Cr) FEMA penalty (arthneeti summary of shareholder letter, Nov 2026; secondary source, verify). Management flagged a difficult Q3 travel outlook. Avoid FEMA/penalty and Q3 outlook.",
+    "suggested_hook": "With Q2 FY27 revenue up ~53% to Rs 866 Cr and Classic Vacations now integrated into the TBO platform, booking operations and agent support are handling far more volume across more regions.",
+    "research_sources": [
+      "https://inc42.com/buzz/tbo-tek-q2-profit-rises-12-5-yoy-to-%E2%82%B976-cr-revenue-up-53/ (Inc42, Nov 2026)",
+      "https://www.arthneeti.com/announcements/tbo-tek-ltd-shareholders-letter-on-financial-results-02-nov-2026 (aggregator; FEMA penalty mention, medium reliability)",
+      "https://skift.com/2025/09/02/tbo-tek-buys-classic-vacations-for-125-million-to-expand-in-u-s-luxury-travel-exclusive/ (Skift, Sep 2025)",
+      "https://skift.com/2026/02/11/tbos-north-america-deal-begins-to-show-up-in-the-numbers/ (Skift, Feb 2026)",
+      "https://www.businesstoday.in/markets/stocks/story/tbo-tek-shares-in-focus-as-gurugram-based-firm-to-buy-classic-vacations-for-125-million-492178-2025-09-03 (Business Today, Sep 2025)"
+    ]
+  },
+  {
+    "company_name": "Housing.com (REA India / Locon Solutions)",
+    "city": "Gurugram",
+    "what_they_do": "Online real-estate marketplace for buying, renting and listing residential property in India.",
+    "recent_news": "16 Jul 2026: Aurum PropTech's board approved acquiring 100% of Locon Solutions (owner of Housing.com) in an all-stock deal valued at ~Rs 458 Cr; REA India's stake in Aurum rises to 24.9%; completion targeted before 30 Sep 2026 (Business Today, Inc42). Earlier: REA India FY25 (to Jun 2025) revenue up 25% to Rs 711 Cr; app traffic +19%, verified listings +58%.",
+    "repetitive_work": [
+      "Listing verification and moderation (photos, duplicates, fraud checks)",
+      "Lead routing and follow-up for builders, brokers and owners",
+      "Customer support for subscribers and rental-service users",
+      "Sales ops: broker/builder subscription onboarding, invoicing, renewals"
+    ],
+    "contact_role_check": "Praveen Sharma appointed CEO of REA India/Housing.com in July 2025; quoted as CEO in Mar, Jun and Jul 2026 coverage. UNVERIFIED after the Aurum PropTech acquisition closes; his role under Aurum ownership not confirmed. Re-check before sending.",
+    "flags": "Ownership change in progress (sale to Aurum PropTech; REA Group classified India as discontinued and booked ~A$111M impairment in FY26). H1 FY26 Housing.com revenue flat; Q3 FY26 core revenue reportedly down. Avoid impairment, flat revenue and 'REA exit' framing; frame around integration.",
+    "suggested_hook": "As Housing.com moves into Aurum PropTech's platform under the July 2026 agreement, listing verification, lead routing and broker onboarding will need to run consistently across a combined system.",
+    "research_sources": [
+      "https://www.businesstoday.in/real-estate/story/aurum-proptech-to-acquire-housingcom-for-rs458-crore-543469-2026-07-16 (Business Today, 16 Jul 2026)",
+      "https://inc42.com/buzz/aurum-proptech-to-acquire-housing-com-for-%E2%82%B9458-cr/ (Inc42, Jul 2026)",
+      "https://www.outlookbusiness.com/corporate/housingcom-parent-firm-rea-india-clocks-25-revenue-growth-to-aud-1292-mn-last-fiscal (Outlook Business, FY25)",
+      "https://www.onlinemarketplaces.com/articles/rea-group-h1-fy26-australia-carries-the-load-as-india-is-rebuilt/ (OnlineMarketplaces, Feb 2026)",
+      "https://indiantelevision.com/mam/rea-india-taps-kapil-goswami-to-drive-growth-at-housing-com/ (Jul 2026, Sharma still CEO)"
+    ]
+  },
+  {
+    "company_name": "ITC Hotels",
+    "city": "Gurugram (corporate office; registered office Kolkata)",
+    "what_they_do": "Listed hotel company demerged from ITC Ltd, operating luxury and premium hotels under ITC Hotels, Mementos, Welcomhotel, Storii and Fortune brands, plus branded residences.",
+    "recent_news": "Q2 FY27 (late Oct 2026): consolidated revenue from operations up ~26% YoY to ~Rs 1,054 Cr; net profit up ~52% to ~Rs 203 Cr; EBITDA margin expanded to ~32% from 29.3%; branded residences contributed Rs 71 Cr (FPJ, Kotak Neo). Consolidation includes 2026 acquisitions (Kerala Luxury Resorts, GHK Hospitality).",
+    "repetitive_work": [
+      "Reservations and group/MICE booking handling across channels",
+      "Guest communication: pre-arrival, requests, feedback and review responses",
+      "Procurement and vendor invoice processing across properties",
+      "Revenue management reporting and rate/inventory updates"
+    ],
+    "contact_role_check": "Amandeep Sarna appointed Chief Digital & Information Officer effective 1 Apr 2025 (exchange filing via Business Standard; Elets CIO, Apr 2025). No change found in 2026 coverage. Likely current.",
+    "flags": "None material found. Note: figures include acquired businesses, so cite headline numbers only. Registered office is Kolkata; corporate/digital teams in Gurugram.",
+    "suggested_hook": "With Q2 FY27 revenue up ~26% to about Rs 1,054 Cr and newly acquired properties being brought into the portfolio, there is more reservations, guest-communication and procurement work to run consistently across hotels.",
+    "research_sources": [
+      "https://www.freepressjournal.in/business/itc-hotels-q2-profit-jumps-52-to-203-crore-revenue-rises-26-to-1054-crore (FPJ, Oct 2026)",
+      "https://www.kotakneo.com/news/stocks/itc-hotels-q2-fy-27-results-share-price-in-focus/ (Kotak Neo, Oct 2026)",
+      "https://www.business-standard.com/markets/itc-hotels-ltd-share-price-91836/announcements/nse-exchange-25288042 (exchange filing on Sarna appointment)",
+      "https://cio.eletsonline.com/?p=74424 (Elets CIO, 3 Apr 2025)",
+      "https://hrtoday.in/amandeep-sarna-appointed-chief-digital-information-officer-at-itc-hotels-limited/ (HR Today, 2025)"
+    ]
+  },
+  {
+    "company_name": "ReNew (ReNew Energy Global plc)",
+    "city": "Gurugram",
+    "what_they_do": "Nasdaq-listed Indian renewable energy company that develops and operates wind, solar and hybrid power projects and manufactures solar modules and cells.",
+    "recent_news": "Q2 FY27 (reported 2 Nov 2026): net profit Rs 642 Cr vs Rs 468 Cr a year earlier; adjusted EBITDA ~Rs 3,360 Cr vs Rs 2,620 Cr; FY27 adjusted EBITDA guidance low end raised to Rs 10,500-10,900 Cr; expects 1.6-2.4 GW construction by Mar 2027. Pending take-private by CPP Investments and Sumant Sinha at $7.02/share, expected effective Q1 CY2027.",
+    "repetitive_work": [
+      "Plant O&M: generation/curtailment data logging, SCADA alarm triage and maintenance tickets",
+      "Land acquisition and project permitting documentation",
+      "Procurement and vendor invoice processing for EPC and manufacturing",
+      "Regulatory/compliance reporting and lender/investor reporting"
+    ],
+    "contact_role_check": "Sumant Sinha is Founder, Chairman & CEO and a party to the August 2026 take-private agreement with CPP Investments. Current.",
+    "flags": "Take-private pending (shareholder, court, regulatory approvals); earlier Masdar-led bid collapsed Dec 2025 (stock fell ~27%). Solar curtailment cost ~$9-10M in Q2. Avoid deal/delisting, offer price and curtailment topics.",
+    "suggested_hook": "With Q2 FY27 net profit up to Rs 642 Cr and 1.6-2.4 GW under construction for completion by March 2027, the volume of plant, procurement and compliance paperwork across ReNew's portfolio keeps climbing.",
+    "research_sources": [
+      "https://www.earningswhispers.com/transcript/RNW/Q22027 (Q2 FY27 call, Nov 2026)",
+      "https://greenstocknews.com/news/nasdaq/rnw/renew-announces-results-for-the-second-quarter-of-fiscal-2027-q2-fy27-and-first-half-of-fiscal-2027-h1-fy27-both-ended-september-30-2026 (company release mirror)",
+      "https://finviz.com/news/414554/renew-delivers-accelerating-growth-and-raises-ebitda-guidance-but-the-702-take-private-caps-the-stock (Nov 2026)",
+      "https://www.zawya.com/business/energy/masdar-pulls-out-renew-energy-buyout-consortium-nbcubz2h (Dec 2025, red-flag context)",
+      "https://www.saurenergy.com/solar/the-missed-deal-of-the-year-renew-globals-nasdaq-delisting-10955391"
+    ]
+  },
+  {
+    "company_name": "Honasa Consumer (Mamaearth)",
+    "city": "Gurugram",
+    "what_they_do": "Listed digital-first beauty and personal care company owning Mamaearth, The Derma Co., Aqualogica, Dr. Sheth's, BBlunt and other brands, sold online and through offline retail.",
+    "recent_news": "Q2 FY27 (early Nov 2026): consolidated revenue up 35.9% YoY to Rs 731 Cr; net profit up ~87% to Rs 73 Cr; EBITDA nearly doubled to ~Rs 93 Cr with 12.7% margin; Varun Alagh called it the highest revenue growth since listing; focus categories >80% of business (YourStory, Inc42, exchange4media).",
+    "repetitive_work": [
+      "Distributor/retailer order processing, claims and trade-scheme settlement",
+      "Marketplace and quick-commerce catalogue/listing management across brands",
+      "Consumer care: order, delivery and product-query tickets",
+      "Finance: reconciliation of marketplace payouts, returns and credit notes"
+    ],
+    "contact_role_check": "Varun Alagh is Co-founder & CEO, quoted on Q2 FY27 results (Nov 2026). Current.",
+    "flags": "Past issues (not current): FY25 Q2 loss and inventory correction in late 2024. No current red flags found; avoid referencing the 2024 inventory reset or stock-price history.",
+    "suggested_hook": "With Q2 FY27 revenue up 36% to Rs 731 Cr, the highest growth since listing, the order, claims and marketplace reconciliation work across Honasa's brands is scaling just as fast.",
+    "research_sources": [
+      "https://yourstory.com/2026/11/mamaearth-parent-honasa-q2-net-profit-rises-87-pc (YourStory, Nov 2026)",
+      "https://inc42.com/buzz/mamaearth-parent-honasas-q2-profit-jumps-87-yoy-to-%E2%82%B973-cr/ (Inc42, Nov 2026)",
+      "https://www.exchange4media.com/marketing-news/honasa-consumer-posts-36-revenue-growth-in-q2-fy27-ebitda-nearly-doubles-160075.html (exchange4media, Nov 2026)",
+      "https://entrackr.com/fintrackr/mamaearth-parent-reports-rs-39-cr-profit-on-rs-538-cr-revenue-in-q2-fy26-10650997 (Entrackr, Nov 2025)"
+    ]
+  },
+  {
+    "company_name": "Astrotalk",
+    "city": "Noida",
+    "what_they_do": "Online astrology consultation platform connecting users with astrologers via chat/call/video, plus an e-commerce store for spiritual products, serving India and overseas users.",
+    "recent_news": "FY26 (reported late Oct/early Nov 2026): operating revenue up 55% to Rs 1,823 Cr; net profit up ~10x to Rs 222 Cr; overseas share of revenue rose to 34% from 20%; store revenue up 4.4x to Rs 166 Cr (Inc42). Became a unicorn at $1B valuation via ESOP buyback (YourStory, Aug 2026). Preparing for possible 2027 listing.",
+    "repetitive_work": [
+      "Astrologer onboarding, verification, quality audits and payouts",
+      "Customer support: wallet recharges, refunds and session disputes",
+      "E-commerce order fulfilment and returns for the store",
+      "Marketing ops: campaign reporting across a large performance-marketing budget"
+    ],
+    "contact_role_check": "Puneet Gupta is Founder & CEO, quoted on FY26 results and IPO plans (2026). Current.",
+    "flags": "Reported GST demand (~Rs 47.5 Cr plus equal penalty, order received 13 Mar 2026; single fragmentary source, unconfirmed). Marketing spend up 144% to Rs 823 Cr drew criticism. Category sensitivity (astrology). Avoid GST, marketing-spend and efficacy topics.",
+    "suggested_hook": "With FY26 revenue up 55% to Rs 1,823 Cr and overseas users now 34% of revenue, astrologer onboarding, wallet support and store fulfilment are running at a much larger scale.",
+    "research_sources": [
+      "https://inc42.com/buzz/astrotalks-fy26-profit-jumps-10x-to-%E2%82%B9222-cr-revenue-zooms-55-yoy/ (Inc42, Oct/Nov 2026)",
+      "https://yourstory.com/2026/08/astrotalk-turns-unicorn-via-esop-buyback (YourStory, Aug 2026)",
+      "https://openthemagazine.com/business/astrotalks-1823-crore-question-what-are-people-really-paying-for (Open, 2026; critical context)",
+      "https://inc42.com/features/can-astrotalk-chart-a-future-beyond-astrology/ (Inc42)",
+      "https://www.exchange4media.com/people-movement-news/astrotalk-appoints-deepak-khetan-as-its-first-cfo-ahead-of-ipo-146553.html (Aug 2025)"
+    ]
+  },
+  {
+    "company_name": "DeHaat",
+    "city": "Gurugram",
+    "what_they_do": "Agritech platform providing farmers with agri-inputs, advisory, financing linkages and market access through a network of micro-entrepreneur-run DeHaat centres, plus exports and own-brand products.",
+    "recent_news": "FY25: revenue ~Rs 3,000-3,041 Cr, up ~11% (Inc42, Entrackr); EBITDA-positive in Q1 FY26 per CEO (Inc42, Jul 2025). Aug 2026: consumer brand DeHaat Honest Farms raised Rs 35 Cr pre-Series A led by OTP Ventures (DealStreetAsia). Exports target ~Rs 800 Cr for FY26 (unconfirmed achievement).",
+    "repetitive_work": [
+      "Centre/franchise order processing and inventory replenishment",
+      "Farmer advisory queries (crop issues) and call-centre follow-ups",
+      "Procurement, quality grading and export documentation",
+      "Credit/collections tracking with micro-entrepreneurs and finance partners"
+    ],
+    "contact_role_check": "Shashank Kumar is Co-founder & CEO, quoted in 2025 and Jul 2026 (Business Today) coverage. Current.",
+    "flags": "FY26 revenue reportedly fell ~10% to Rs 2,715 Cr with net loss ~Rs 224 Cr (NewsBytes summary; single secondary source, verify). FY25 'profit' was from non-cash gains. Avoid profitability and FY26 revenue figures; stick to scale/network.",
+    "suggested_hook": "Running a network of DeHaat centres alongside a growing exports and own-brand business means a steady flow of orders, advisory queries and export paperwork that has to move quickly.",
+    "research_sources": [
+      "https://inc42.com/buzz/dehaat-posts-inr-369-cr-profit-in-fy25-on-back-of-non-cash-gains (Inc42)",
+      "https://inc42.com/buzz/dehaat-turns-profitable-in-q1-fy26-eyes-full-year-profitability/ (Inc42, Jul 2025)",
+      "https://entrackr.com/fintrackr/dehaat-cuts-losses-by-15-to-rs-207-cr-in-fy25-10504383 (Entrackr)",
+      "https://www.dealstreetasia.com/stories/otp-dehaat-atomberg-492378 (DealStreetAsia, Aug 2026)",
+      "https://www.newsbytesapp.com/news/business/dehaat-revenue-falls-nearly-10-to-rs2715cr-net-loss-rs224cr/tldr (NewsBytes, FY26; low-medium reliability)",
+      "https://www.businesstoday.in/amp/magazine/deep-dive/story/how-improving-profitability-is-reviving-investor-interest-in-agritech-544742-2026-07-23 (Business Today, 23 Jul 2026)"
+    ]
+  },
+  {
+    "company_name": "Zupee",
+    "city": "Gurugram",
+    "what_they_do": "Former real-money skill-gaming platform (Ludo etc.); stopped real-money games in Aug 2025 after the Promotion and Regulation of Online Gaming Act, 2025, and in Oct 2026 announced it was exiting gaming for 'AI-led ventures'.",
+    "recent_news": "16 Oct 2026: announced exit from gaming business to build AI-led ventures (exchange4media). 27 Oct 2026: shut Zupee Studio (microdrama) and NeoAstro (astrology) and reportedly laid off all remaining employees; Inc42 reports the company is on the verge of shutting down. Earlier layoffs: ~170 (30%) in Sep 2025, ~200 (~40%) in Jan/Feb 2026.",
+    "repetitive_work": [
+      "Not applicable: operations reportedly wound down; no active departments to target."
+    ],
+    "contact_role_check": "Dilsher Singh Malhi was Founder & CEO through the 2025-2026 layoffs; company now reportedly has no remaining staff. Role effectively moot.",
+    "flags": "SEVERE: RMG ban, two layoff rounds, full workforce reportedly laid off Oct 2026, Inc42 describes AI pivot as cover for shutdown. Recommend DROPPING from outreach.",
+    "suggested_hook": "Not recommended. Do not email: the company is reportedly shutting down.",
+    "research_sources": [
+      "https://www.exchange4media.com/media-others-news/zupee-exits-gaming-business-after-rmg-ban-pivots-to-ai-ventures-159220.html (exchange4media, Oct 2026)",
+      "https://www.exchange4media.com/media-others-news/zupee-shuts-microdrama-platform-zupee-studio-neoastro-amid-ai-pivot-159540.html (exchange4media, 27 Oct 2026)",
+      "https://inc42.com/buzz/why-zupees-ai-pivot-was-a-smokescreen-for-its-shutdown/ (Inc42, 2026)",
+      "https://yourstory.com/2026/01/zupee-cuts-about-200-jobs-in-second-layoff-after-money-gaming-ban (YourStory, Jan 2026)",
+      "https://yourstory.com/2025/09/zupee-employees-real-money-gaming-ban-layoffs (YourStory, Sep 2025)"
+    ]
+  }
+]

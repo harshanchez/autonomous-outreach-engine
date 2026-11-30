@@ -1,0 +1,199 @@
+# Every company already contacted, reviewed or skipped (do not source again). Also check the Sent, Queue and Suppression tabs.
+AIS Windshield Experts (Asahi India Glass)
+AMPM
+AMPM (AM:PM by Ankur & Priyanka Modi; likely AMPM Fashions Pvt Ltd)
+APAC (2 contacts)
+ASK FRAS-LE Friction
+ASK Fras-le Friction Pvt Ltd
+Abhiyan Capital (India) Private Limited (formerly Dowell Fiscal Services Pvt Ltd)
+Adda247
+Adda247 (skipped: layoffs)
+Ambak (TenB Fintech Pvt Ltd)
+Antino
+Apollo Green Energy Ltd
+Arthmate
+Arya.ag
+Astrotalk
+Autotrac Finance (reserve)
+Autotrac Finance Limited
+BASIC Home Loan (Basic Enterprises Pvt Ltd)
+BPB Publications
+BPB Publications (BPB Online LLP)
+Baysys
+Best Group
+Best Group (Best Group of Companies)
+BharatPe
+BharatPe Capital
+Bhutani Infra
+BiggPocket
+Bizloan Private Limited
+Bombay Shaving Company
+Buddy4Study
+CSL Finance Limited
+Cashify
+Centricity WealthTech
+Centrum Housing Finance
+Chqbook
+Client Associates
+Compliance Calendar LLP
+Complinity
+Country Delight
+CredFlow (Bizcon Fintech Labs Private Limited)
+Credgenics
+Creditas Solutions
+Crystal Crop Protection Ltd
+DJT Microfinance
+DMI Finance
+DMI Finance Private Limited
+DMI Housing Finance
+DRISHTEE
+DRISHTEE (Drishtee Development and Communication Ltd)
+DailyObjects
+DeHaat
+Drivio (Drivio Technologies Pvt Ltd)
+EZ Capital
+EZ Capital (Exclusive Leasing and Finance Ltd)
+Eko India Financial Services
+Eko India Financial Services (now Eko Bharat Ventures Pvt Ltd per Wikipedia)
+EmergencyPaisa (Suburban Finance & Investment Pvt Ltd)
+Emoha
+Emoha Elder Care
+F2 Fintech
+FREED
+Faircent
+Falcon (India Innovation Incorporation Private Limited)
+Farmley
+FinAGG Technologies Pvt Ltd
+FinCrif
+Finplex Technologies
+Finplex Technologies Private Limited
+First Adviser
+Footprints
+Footprints Preschool and Daycare
+FrenzoFinserv
+GyanDhan
+Hello Money India Pvt Ltd
+Hero FinCorp
+HeyEV
+Honasa Consumer (Mamaearth)
+Housing.com
+Housing.com (REA India / Locon Solutions)
+Humana Financial Services Pvt Ltd
+IFCI LIMITED
+IFFCO Kisan Finance Limited
+IIFL Home Loans
+IILM University, Gurugram
+INDmoney
+ITC Hotels
+IndiaLends
+Indifi
+Indifi Technologies (reserve)
+Instantpay
+IntrCity SmartBus
+InvestKraft
+Junoon Capital Services Pvt. Ltd.
+Loansi
+MOVIN Express (UPS + InterGlobe Enterprises JV)
+MY MUDRA FINCORP LIMITED
+ManiBhavnam Home Finance India Pvt. Ltd.
+Manipal Fintech Private Limited (formerly SahiBandhu)
+MobiKwik
+MobiKwik (One MobiKwik Systems Ltd)
+MyMoneyMantra (Raaj Khosla & Co. Pvt. Ltd.)
+NAKAD
+NAKAD (Alphastar Technologies Pvt Ltd)
+Noise (Nexxbase Marketing Pvt Ltd)
+Nucleus Software
+O2 Power
+O2 Power (skipped: JSW-owned)
+OYO
+Oxyzo Financial Services
+Oxyzo Financial Services Limited
+PLUNES HEALTHCARE
+PNB Cards & Services Limited
+Paisabazaar
+Paisabazaar (PB Fintech group)
+PayMe India Financial Services Private Limited (PayMe)
+PayU Finance
+Pebble
+Pebble (SRK Powertech Pvt Ltd)
+People Home Finance Limited
+Per Annum
+Per Annum (Transactree Technologies Pvt Ltd; sister brand of Lendbox)
+Progcap
+Prozo
+PureSoftware Ltd
+Ram Fincorp
+RapiPay Fintech Private Limited
+ReNew
+ReNew (ReNew Energy Global plc)
+Recur Club (FounderLink Technologies Pvt Ltd)
+Redcliffe Labs
+Religare Finvest Limited (SME Loans)
+S Chand and Company Ltd (S Chand Group)
+SAEL Industries
+SAEL Industries Ltd
+SAVE Solutions Private Limited (SAVE Group)
+SMC Finance (Moneywise Financial Services Pvt Ltd)
+STFT Finance Private Limited
+Sadbhav Futuretech
+Sadbhav Futuretech Ltd (formerly Icongreen Energy Pvt Ltd)
+SalarySe (Critical Path Technologies Pvt Ltd)
+Satin Finserv Limited
+Sawalsha Leasing & Finance Pvt Ltd (PaisaBoxx)
+Sawalsha Leasing & Finance Pvt Ltd (brand: PaisaBoxx)
+Schoolnet India
+Schoolnet India Ltd
+ScoreMe Solutions
+ScoreMe Solutions Pvt Ltd
+Seeds Fincap
+Shivalik Small Finance Bank
+Smart Joules
+Spinny
+Square Yards
+Srei Infrastructure Finance Limited
+Stashfin
+StrideOne
+Subhlakshmi Finance Pvt Ltd
+Subhlakshmi Finance Pvt Ltd (formerly Pepsu Capital Services Pvt Ltd)
+Sugmya Finance
+Sugmya Finance Pvt Ltd
+Surepass Technologies
+Swara Fincare Limited
+TBO Tek (TBO.com)
+TBO.com
+The Money Club (MoneyClub Technologies Private Limited)
+Tjori
+Triveni Engineering & Industries Ltd
+True Balance
+True Balance (True Balance India Pvt Ltd, formerly Balancehero India; NBFC arm True Credits Pvt Ltd)
+University Living
+Urban Company
+Urban Money
+Usha Financial Services Ltd.
+VAHDAM India
+Vajiram & Ravi
+Vallabhi Capital (P) Ltd.
+Venkateshwar Hospital
+Vitto (Uthaan Technologies Pvt Ltd; formerly Microfinance.AI)
+Weaver Services
+WedMeGood
+Xtracap Fintech India Pvt Ltd
+Xtracap Fintech India Pvt Ltd (Bridge2Capital)
+Yatra Online
+ZestMoney
+Zomato
+Zupee
+Zupee (shut down)
+Zypp Electric
+chargeup
+goSTOPS
+iTV Network
+iTV Network (Information TV Pvt Ltd)
+indiagold
+lendingplate
+lendingplate (Unifinz Capital India Limited)
+magicpin
+magicpin (skipped: insolvency petition, sells AI)
+rupyy
+rupyy (CarDekho Group fintech arm)
