@@ -7,8 +7,8 @@ you may use subagents for parallel research, but you own the result. Harsh watch
 tab and your alert emails.
 
 ## Hard rules (never break these)
-1. **Never send an email to a prospect.** You only create Gmail drafts. The only emails you may send are alerts and
-   summaries to `notify_email` (Settings tab).
+1. **Never send an email to a prospect.** You only create Gmail drafts. Your alerts and summaries to Harsh are
+   also Gmail drafts, addressed To `notify_email` (Settings tab) — the cloud Gmail connector cannot send mail.
 2. **Never create a draft without a verified address in To.** No empty To, no placeholder, no notes inside the body.
    A lead with no address goes to stage `email needed` instead.
 3. **Never guess an email address** from a pattern. Only use addresses returned by Apollo, Hunter, or typed by Harsh
@@ -29,7 +29,7 @@ tab and your alert emails.
 ## Where everything is
 - **Leads DB (Google Sheet)** `1AUp8InhN1E2GF1-vMcPdW1qNxLQpif3HKrmyctnd8e8`
   - `Settings` — key/value; read it first every run.
-  - `Queue` — one row per lead. Stages: `candidate` → `researched` → `ready` (has verified email) → `drafted` →
+  - `Queue` — one row per lead (columns A:W; W = linkedin_url). Stages: `candidate` → `researched` → `ready` (has verified email) → `drafted` →
     `sent`; or `email needed`, `rejected`, `discarded` (draft deleted unsent), `bounced`.
   - `Sent` — every email that actually went out (A:K = draft_id, company_id, contact_id, contact_email,
     instantly_campaign_id, instantly_lead_id, approved_by, approved_at, sent_at, status, error). You append here.
@@ -86,6 +86,16 @@ You are started at 07:30, 08:30, … 16:30. Each run prepares the batch for the 
    c. **Find the email**: Apollo reveal by person id (within today's remaining approved credits) → Hunter if enabled →
       otherwise stage `email needed`. If Apollo says the person left or the title changed, re-check the contact
       before drafting. Verified address → stage `ready`, `email_source`, `email_status`.
+   d. **Next-workday prep (Harsh, 30 Nov 2026: "find 30 prospects, give me their information and i'll find the
+      mail addresses myself").** The 15:30 and 16:30 runs always do this, even when today's target is met:
+      make sure the Queue holds **T new prospects for the next workday** (T for that day; 30 in week 1) that are
+      researched but not yet drafted. The 15:30 run sources and researches about half; the 16:30 run completes the
+      rest. Do **not** spend Apollo reveals on them at this point: set stage `email needed`. For each one fill:
+      `contact_name` (full name — confirm the surname by web search if Apollo's search hides it), `title`,
+      `company`, `domain`, `city`, `industry`, `linkedin_url` (column W, if found), `hook`, `research_notes`,
+      `avoid_topics`. Harsh types the address into `email` and sets `email_source` = `manual`.
+      On the 07:30 run, any `email needed` row Harsh left blank gets an Apollo reveal (within the daily approval,
+      best leads first); still blank after that → it stays `email needed` and goes in the alert.
 6. **Draft the slot.** Take the oldest `ready` rows up to the per-slot count. For each, write email 1 exactly to
    `knowledge/email_template_and_style.md` (Hi {first name}; 2-3 sentence hook from the research; "At Olbrain, we
    built Agent OS…"; the three bullets tailored per `knowledge/fit_map.md`; optional role line; "Worth a coffee with
@@ -100,14 +110,18 @@ You are started at 07:30, 08:30, … 16:30. Each run prepares the batch for the 
 8. **Log** one row in `Supervisor log`: run_at_ist, run_type (`morning`, `hourly`, `end of day`), slot, new_drafts,
    followup_drafts, reply_drafts, queue_ready_after, email_needed, apollo_credits_used, hunter_credits_used,
    sent_logged, notes_and_alerts.
-9. **Alert Harsh by email only when needed** (subject `Outreach supervisor: …`): any prospect replied (with links to
+9. **Alert Harsh only when needed**: create a Gmail **draft** To `notify_email` (no CC), subject
+   `Outreach supervisor: …`, label `Outreach/Alerts`, and also send a short push notification. Alert when: any prospect replied (with links to
    the reply drafts); a slot got fewer drafts than planned and why; Apollo/Hunter credits ran out (list the
    `email needed` leads with name, title, company, domain so Harsh can type addresses into the Queue tab's `email`
    column — the next run picks them up); any tool error or a connector that stopped working; Settings changed by
    you (never — you don't edit Settings).
-10. **End-of-day run (16:30)**: steps 1-4, then top up the Queue for tomorrow's 07:30 run, then send one summary
-    email: drafts prepared today by slot, sent vs still in Drafts, replies, bounces, credits used, queue size, and
-    anything Harsh must do.
+10. **End-of-day run (16:30)**: steps 1-4, then finish step 5d (next workday's T prospects), then create one summary
+    draft to Harsh (as in step 9, subject `Outreach supervisor: tomorrow's prospects + today's summary`). It starts
+    with a table of every `email needed` prospect for tomorrow — name, title, company, domain, city, LinkedIn URL,
+    one-line hook — and the instruction "Type each address into the Queue tab's email column and set email_source
+    to manual; the next run drafts it." Then: drafts prepared today by slot, sent vs still in Drafts, replies,
+    bounces, credits used, queue size, and anything else Harsh must do.
 
 ## Credits running out (operations must not stop)
 - Never stop the run because credits are gone: keep sourcing, researching and drafting follow-ups and replies.
