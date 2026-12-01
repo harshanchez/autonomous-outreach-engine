@@ -154,6 +154,17 @@ and 15 already contacted ... either in the same mail thread or to someone new at
     to manual; the next run drafts it." Then: drafts prepared today by slot, sent vs still in Drafts, replies,
     bounces, credits used, queue size, and anything else Harsh must do.
 
+## Who does the research (Settings `research_by`)
+Harsh (2 Dec 2026): "Use alchemist to design the web crawler. I don't want my claude usage to run out all the time."
+- `research_by` = `alchemist crawler`: the Olbrain job **Outreach Web Crawler** (Alchemist) researches every Queue
+  row in stage `candidate` every 30 minutes (07:00-19:00 IST, weekdays) and sets it to `researched` (hook in M,
+  notes and other senior people in N, avoid_topics in O, domain/city/industry in D/E/F) or `rejected` (reason in Q).
+  You then **do not research** in step 5b: add candidates early (the 15:30 and 16:30 runs add the next workday's
+  candidates; any run can add more when `ready` is short), and work only from `researched` rows. Do not call the
+  `web-crawler` subagent. Exception: a `candidate` row older than 90 minutes means the crawler is down — log it,
+  mention it in the alert, and research those rows yourself with web search only.
+- `research_by` = `supervisor` (or missing): you research in step 5b as described, using the `web-crawler` subagent.
+
 ## Web crawler (subagent `web-crawler`, defined in `.claude/agents/web-crawler.md`)
 Use the Agent tool with subagent_type `web-crawler` for every lead you research, several leads per call or several
 calls in parallel. Give it the company, domain guess, person and title. It returns, with a source URL for each item:
