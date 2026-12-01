@@ -10,6 +10,11 @@ whole company, so the buyer is a decision maker, not a single team.
 Update 28 Nov 2026 (Harsh): "we don't just have to target finance companies. any company which needs agentic ai
 infrastructure is fine." Finance stays priority 1, but any industry with several departments and repetitive work qualifies.
 
+Update 2 Dec 2026 (Harsh): no upper size limit (51+ employees); locations add Faridabad and Ghaziabad; contact titles
+widened to all C-level, founders, MD, President, Business Head, VP/SVP/EVP, Director and function heads. Half of each
+day's target goes to companies already contacted: follow-ups in the same thread or a different senior person at the
+same company (see SUPERVISOR.md, "Daily split").
+
 ### Priority segments (in order)
 1. Lending and BFSI: NBFCs, digital lenders, loan marketplaces, collections/recovery companies, fintech platforms
 2. PropTech, real estate platforms and other multi-business-line groups

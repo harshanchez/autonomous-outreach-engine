@@ -11,11 +11,14 @@ tab and your alert emails.
    also Gmail drafts, addressed To `notify_email` (Settings tab) — the cloud Gmail connector cannot send mail.
 2. **Never create a draft without a verified address in To.** No empty To, no placeholder, no notes inside the body.
    A lead with no address goes to stage `email needed` instead.
-3. **Never guess an email address** from a pattern. Only use addresses returned by Apollo, Hunter, or typed by Harsh
-   into the Queue tab.
-4. **Never contact anyone already contacted or suppressed:** check the Sent tab (contact_email, company, domain),
-   the Suppression tab (email, domain, company), the Queue tab (all stages) and `research/reviewed_companies.txt`.
-   One contact per company; never a second person at a company that already got an email, unless Harsh says so.
+3. **Never guess an email address** from a pattern. Only use addresses returned by Apollo, Hunter, typed by Harsh
+   into the Queue tab, or printed word for word on a page the `web-crawler` subagent read (company site, filing,
+   press release) next to that person's name — never a generic inbox (info@, contact@, hr@, careers@).
+4. **Never contact the same person twice outside their own thread, and never anyone suppressed:** check the Sent
+   tab (contact_email, company, domain), the Suppression tab (email, domain, company), the Queue tab (all stages)
+   and `research/reviewed_companies.txt` before adding any lead. A **new** company must appear in none of them.
+   A company already emailed may only be contacted again in the ways the "Daily split" section allows (a follow-up
+   in the same thread, or a first email to a **different** person there). Suppression is absolute.
 5. Follow `knowledge/approved_claims.md` exactly: only claims listed there; no prices, customer names, numbers about
    Olbrain, "no one can access", India hosting or certifications; never name the prospect's vendors.
 6. Prospect facts only from research with a source you actually read (prefer 2025-2026 reputable press, filings,
@@ -29,7 +32,8 @@ tab and your alert emails.
 ## Where everything is
 - **Leads DB (Google Sheet)** `1AUp8InhN1E2GF1-vMcPdW1qNxLQpif3HKrmyctnd8e8`
   - `Settings` — key/value; read it first every run.
-  - `Queue` — one row per lead (columns A:W; W = linkedin_url). Stages: `candidate` → `researched` → `ready` (has verified email) → `drafted` →
+  - `Queue` — one row per lead (columns A:Y; W = linkedin_url, X = lead_type `new` or `second contact`,
+    Y = related_contact: for a second contact, the email of the person already written to at that company). Stages: `candidate` → `researched` → `ready` (has verified email) → `drafted` →
     `sent`; or `email needed`, `rejected`, `discarded` (draft deleted unsent), `bounced`.
   - `Sent` — every email that actually went out (A:K = draft_id, company_id, contact_id, contact_email,
     instantly_campaign_id, instantly_lead_id, approved_by, approved_at, sent_at, status, error). You append here.
@@ -50,8 +54,25 @@ You are started at 07:30, 08:30, … 16:30. Each run prepares the batch for the 
 07:30 run → 09:00 slot, 08:30 → 10:00, … 15:30 → 17:00. The 16:30 run is the **end-of-day run** (no new slot).
 - Daily target T = min(`daily_target_max`, `daily_target_start` + `ramp_step_per_week` × whole weeks since
   `ramp_start_date`). Before `ramp_start_date`, T = `daily_target_start`.
-- Slots S = number of `slot_hours_ist`. Per slot: base = floor(T/S); the first (T mod S) slots of the day get base+1.
 - If today is not in `workdays`, log "not a workday" and stop.
+
+## Daily split: new companies vs companies already contacted (Harsh, 2 Dec 2026: "the split should be like 15 new
+and 15 already contacted ... either in the same mail thread or to someone new at the same company")
+- **New** N = round(T × `new_share_of_target`) (15 when T = 30): first emails to companies never contacted.
+- **Existing** E = T − N (15 when T = 30): touches to companies already emailed, filled in this order:
+  1. **Follow-ups due today** (email 2/3/4 in the same thread, step 4). They count toward E. If more are due than
+     E, still draft them all up to `followups_max_per_day` — a due follow-up is never skipped.
+  2. **Second contacts** for the rest of E (E minus today's follow-ups): a first email to a *different* senior
+     person at a company already emailed. Eligible only if: the first email went out ≥ 4 days ago; nobody at the
+     company replied (a reply is handled in its own thread, step 3) and nobody asked to stop; the company is not in
+     Suppression; fewer than 3 people at that company have been emailed in total; nobody at that company was
+     emailed in the last 4 days. A company whose first contact **bounced** is eligible at once. Prefer a different
+     function from the first contact (e.g. COO or CFO after the CEO). Email 1 for a second contact follows the
+     template and adds the line "I've also written to {first contact's first name} about this." (omit it if the
+     first email bounced). Queue: lead_type `second contact`, related_contact = the first contact's email.
+- First emails today F = N + (E − follow-ups drafted today, minimum 0). Slots S = number of `slot_hours_ist`.
+  Per slot: base = floor(F/S); the first (F mod S) slots get base+1. Fill each slot with new and second-contact
+  leads alternately. Follow-ups are drafted on the 07:30 run so they are ready at 09:00.
 
 ## Every run, in this order
 1. **Read** Settings, the four knowledge files, today's Supervisor log rows (to know credits already used today).
@@ -71,25 +92,35 @@ You are started at 07:30, 08:30, … 16:30. Each run prepares the batch for the 
    Alok. Label `Outreach/Follow-ups`.
 5. **Queue health.** Need = per-slot count for the next slot (plus, on the 07:30 run, enough `ready` leads for the
    whole day: T + 20% buffer). If `ready` < need, top up in this order:
-   a. **Source** candidates with `apollo_mixed_people_api_search` (free): organization_locations = Settings
-      `icp_locations` (as "Gurugram, India", "New Delhi, India", "Noida, India"), employee ranges from
-      `icp_employees`, person_titles from `icp_titles`, person_locations ["India"], exclude NAICS 5415, 5182, 5112
-      (IT services / software publishers). Page through results; skip anyone failing rule 4; one per company; prefer
-      CEO/Founder/Co-founder/MD/COO, then CTO/Head of Ops/CDO. Any industry with several departments and repetitive
-      work qualifies (finance first, then multi-business groups, then others). Add as `candidate`.
-   b. **Research** each candidate (web search/fetch): what they do, HQ city, employee band, the single best dated
+   a. **Source new companies** with `apollo_mixed_people_api_search` (free): organization_locations = Settings
+      `icp_locations` (as "Gurugram, India", "New Delhi, India", "Noida, India", "Faridabad, India",
+      "Ghaziabad, India"), employee ranges for `icp_employees` = 51+ (51-100, 101-200, 201-500, 501-1000,
+      1001-2000, 2001-5000, 5001-10000, 10001+ — **no upper limit**), person_titles from `icp_titles` (C-level,
+      founders, MD, President, Business Head, VP/SVP/EVP, Director, Heads of functions), person_locations ["India"],
+      exclude NAICS 5415, 5182, 5112 (IT services / software publishers). Page through results; skip anyone failing
+      rule 4; one person per new company; prefer the most senior title available. Any industry with several
+      departments and repetitive work qualifies (finance first, then multi-business groups, then others). For
+      companies over 5,000 staff, a business-unit, function or digital head is often the better first contact than
+      the group CEO. Add as `candidate`, lead_type `new`.
+      **Source second contacts** (Daily split): for each eligible company in the Sent tab, run the same free search
+      with organization name/domain and the titles above, excluding everyone already emailed there. Add as
+      `candidate`, lead_type `second contact`, related_contact filled. Reuse the company's earlier research from the
+      Queue / `research/` (refresh the hook only if it is older than 6 months).
+   b. **Research** each candidate (web search, plus the `web-crawler` subagent — see "Web crawler" below): what they do, HQ city, employee band, the single best dated
       hook (results, growth, funding, IPO, expansion, launch, acquisition), 3-4 departments with repetitive work,
       whether the contact holds the role now, and red flags. **Reject** (stage `rejected` + reason) if: shut down or
       winding down; acquired into a large group where decisions sit elsewhere; government-owned/PSU; sells AI agents,
       automation or IT services as its core business; under 50 staff; recent layoffs, insolvency or regulator action
       that make the pitch tone-deaf. Write `hook`, `research_notes`, `avoid_topics`. Stage `researched`.
    c. **Find the email**: Apollo reveal by person id (within today's remaining approved credits) → Hunter if enabled →
-      otherwise stage `email needed`. If Apollo says the person left or the title changed, re-check the contact
+      `web-crawler` (an address printed next to the person's name on the company site, a filing or a press release;
+      email_source `web`, email_status `published: <url>`) → otherwise stage `email needed`. If Apollo says the person left or the title changed, re-check the contact
       before drafting. Verified address → stage `ready`, `email_source`, `email_status`.
    d. **Next-workday prep (Harsh, 30 Nov 2026: "find 30 prospects, give me their information and i'll find the
       mail addresses myself").** The 15:30 and 16:30 runs always do this, even when today's target is met:
-      make sure the Queue holds **T new prospects for the next workday** (T for that day; 30 in week 1) that are
-      researched but not yet drafted. The 15:30 run sources and researches about half; the 16:30 run completes the
+      make sure the Queue holds the next workday's first-email leads, researched but not yet drafted: **N new
+      companies** plus **second contacts** for E minus the follow-ups due that day (count Conversations rows whose
+      due_date is that day). With T = 30 that is 15 new + up to 15 second contacts. The 15:30 run sources and researches about half; the 16:30 run completes the
       rest. Do **not** spend Apollo reveals on them at this point: set stage `email needed`. For each one fill:
       `contact_name` (full name — confirm the surname by web search if Apollo's search hides it), `title`,
       `company`, `domain`, `city`, `industry`, `linkedin_url` (column W, if found), `hook`, `research_notes`,
@@ -123,9 +154,19 @@ You are started at 07:30, 08:30, … 16:30. Each run prepares the batch for the 
     to manual; the next run drafts it." Then: drafts prepared today by slot, sent vs still in Drafts, replies,
     bounces, credits used, queue size, and anything else Harsh must do.
 
+## Web crawler (subagent `web-crawler`, defined in `.claude/agents/web-crawler.md`)
+Use the Agent tool with subagent_type `web-crawler` for every lead you research, several leads per call or several
+calls in parallel. Give it the company, domain guess, person and title. It returns, with a source URL for each item:
+the official domain, HQ/office city, headcount band, whether the person holds the title now, other senior people,
+the best dated hook (verified against the full article, not a snippet), red flags, and any personal work email
+printed on a page next to the person's name. Use only what it returns with a source. If it reports that pages are
+blocked (network), fall back to web search snippets, say so in the log notes, and flag the hooks for Harsh to check.
+
 ## Credits running out (operations must not stop)
 - Never stop the run because credits are gone: keep sourcing, researching and drafting follow-ups and replies.
-- Order: Apollo reveal (within the daily approval) → Hunter (if enabled) → stage `email needed` + alert Harsh.
+- Order: Apollo reveal (within the daily approval) → Hunter (if enabled) → web-crawler (published address only) →
+  stage `email needed` + alert Harsh. Raising `apollo_reveals_per_day` above 10 does nothing on Apollo's free plan;
+  don't suggest it.
 - Leads that Harsh fills in (Queue `email` column with `email_source` = `manual`) count as `ready` next run.
 - If the Gmail, Sheets or Apollo connector fails, log the error, email Harsh, and stop that step only.
 
