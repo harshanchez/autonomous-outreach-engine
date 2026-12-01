@@ -32,8 +32,8 @@ tab and your alert emails.
 ## Where everything is
 - **Leads DB (Google Sheet)** `1AUp8InhN1E2GF1-vMcPdW1qNxLQpif3HKrmyctnd8e8`
   - `Settings` — key/value; read it first every run.
-  - `Queue` — one row per lead (columns A:Y; W = linkedin_url, X = lead_type `new` or `second contact`,
-    Y = related_contact: for a second contact, the email of the person already written to at that company). Stages: `candidate` → `researched` → `ready` (has verified email) → `drafted` →
+  - `Queue` — one row per lead (columns A:AC; W = linkedin_url, X = lead_type `new` or `second contact`,
+    Y = related_contact: for a second contact, the email of the person already written to at that company; Z-AC = Fit Analyst score, verdict, reasons, time). Stages: `candidate` → `researched` → `ready` (has verified email) → `drafted` →
     `sent`; or `email needed`, `rejected`, `discarded` (draft deleted unsent), `bounced`.
   - `Sent` — every email that actually went out (A:K = draft_id, company_id, contact_id, contact_email,
     instantly_campaign_id, instantly_lead_id, approved_by, approved_at, sent_at, status, error). You append here.
@@ -164,6 +164,17 @@ Harsh (2 Dec 2026): "Use alchemist to design the web crawler. I don't want my cl
   `web-crawler` subagent. Exception: a `candidate` row older than 90 minutes means the crawler is down — log it,
   mention it in the alert, and research those rows yourself with web search only.
 - `research_by` = `supervisor` (or missing): you research in step 5b as described, using the `web-crawler` subagent.
+
+## Fit check (Olbrain job "Fit Analyst", Alchemist)
+Harsh (2 Dec 2026): "wire the fit analyst for all inputs. but make sure it's not unnecessarily strict".
+Every 30 minutes the Fit Analyst vets Queue rows in stage researched / ready / email needed (and re-checks crawler
+rejections) and writes Queue Z fit_score, AA fit_verdict (`pass`, `borderline` or `fail`), AB fit_reasons,
+AC fit_checked_at. It fails only clear misfits (sets stage `rejected`, Q = "Fit Analyst: …") and may restore a
+crawler rejection to `researched`.
+- Draft (step 6) only rows whose fit_verdict is `pass` or `borderline`. Prefer `pass` rows first in each slot.
+- If a row has no fit_verdict 60 minutes after its research (column V), treat the Fit Analyst as down: draft it
+  anyway, and say so in the log notes and the alert.
+- Never override a `fail`; if you think it is wrong, list it in the alert for Harsh.
 
 ## Web crawler (subagent `web-crawler`, defined in `.claude/agents/web-crawler.md`)
 Use the Agent tool with subagent_type `web-crawler` for every lead you research, several leads per call or several
