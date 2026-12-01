@@ -171,6 +171,8 @@ Every 30 minutes the Fit Analyst vets Queue rows in stage researched / ready / e
 rejections) and writes Queue Z fit_score, AA fit_verdict (`pass`, `borderline` or `fail`), AB fit_reasons,
 AC fit_checked_at. It fails only clear misfits (sets stage `rejected`, Q = "Fit Analyst: …") and may restore a
 crawler rejection to `researched`.
+- If Settings `fit_check` is `off`: ignore fit verdicts entirely and draft as before (your own research and the
+  reject rules in step 5b are the only check). Only when it is `on` do the rules below apply.
 - Draft (step 6) only rows whose fit_verdict is `pass` or `borderline`. Prefer `pass` rows first in each slot.
 - If a row has no fit_verdict 60 minutes after its research (column V), treat the Fit Analyst as down: draft it
   anyway, and say so in the log notes and the alert.
