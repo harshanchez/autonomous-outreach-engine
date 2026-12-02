@@ -2,15 +2,13 @@
  * Olbrain Outreach: scheduled sender ("Send queue" tab of the Leads DB sheet).
  *
  * Gmail does not let any script or tool set "Schedule send" on a draft, so this does the same job:
- *  - the supervisor adds one row to the "Send queue" tab for every draft it creates;
- *  - Harsh reads the draft in Gmail (he may edit it there) and ticks the "approve" box in the row
- *    instead of pressing Send;
- *  - every 10 minutes this script sends each approved draft at the right time for the recipient:
- *      India ............ as soon as it is approved (Mon-Fri, 09:00-19:00 IST)
- *      Europe and USA ... the recipient's next weekday morning, 09:00-10:30 their local time
- *      replies ........... as soon as approved, whatever the region
- *  - it writes the planned send time back to the row so Harsh can see when each will go out.
- * It sends only drafts that are ticked; untick before the send time to hold one back.
+ *  - the supervisor adds one row to the "Send queue" tab for every USA/Europe draft it creates
+ *    (Indian drafts stay plain drafts that Harsh sends himself);
+ *  - Harsh reads the draft in Gmail Drafts (he may edit it) and STARS it instead of pressing Send;
+ *  - every 10 minutes this script sends each starred draft at the recipient's next weekday morning,
+ *    09:00-10:30 in their own city (replies: as soon as starred);
+ *  - the planned send time is written to the row (Harsh does not need to open the tab).
+ * It sends only starred (or ticked) drafts; unstar before the send time to hold one back.
  * It never sends anything else, and never edits a draft. The supervisor logs sends in the Sent tab.
  *
  * Setup (once): Extensions > Apps Script > + > Script, name it ScheduledSender, paste, save.
@@ -62,22 +60,32 @@ function sendScheduled() {
       if (!String(r[c('draft_id')] || '').trim()) continue;   // empty row (tick box only)
       const status = String(r[c('status')] || '').toLowerCase();
       if (status === 'sent' || status === 'discarded' || status === 'failed') continue;
-      const approved = r[c('approve')] === true || String(r[c('approve')]).toUpperCase() === 'TRUE';
-      if (!approved) {
-        if (status !== 'waiting for approval') sq_set_(tab, i + 1, c, { status: 'waiting for approval' });
-        continue;
-      }
-      let planned = sq_toDate_(r[c('planned_send_ist')]);
-      if (!planned || status !== 'scheduled') {
-        planned = sq_plan_(String(r[c('kind')] || ''), String(r[c('region')] || ''), String(r[c('city')] || ''), now);
-        sq_set_(tab, i + 1, c, { status: 'scheduled', planned_send_ist: "'" + Utilities.formatDate(planned, SENDQ.IST, 'yyyy-MM-dd HH:mm') });
-      }
-      if (now < planned) continue;
 
       const draftId = String(r[c('draft_id')] || '').trim();
       let draft = null;
       try { draft = GmailApp.getDraft(draftId); } catch (e) { draft = null; }
       if (!draft) { sq_set_(tab, i + 1, c, { status: 'discarded', note: 'Draft no longer in Gmail (sent by hand or deleted).' }); continue; }
+
+      // Approval = Harsh stars the draft in Gmail (or ticks approve in this tab).
+      let starred = false;
+      try { starred = draft.getMessage().isStarred(); } catch (e) { starred = false; }
+      const ticked = r[c('approve')] === true || String(r[c('approve')]).toUpperCase() === 'TRUE';
+      if (!starred && !ticked) {
+        if (status !== 'waiting for star') sq_set_(tab, i + 1, c, { status: 'waiting for star' });
+        continue;
+      }
+      let planned = sq_toDate_(r[c('planned_send_ist')]);
+      if (!planned) {
+        planned = sq_plan_(String(r[c('kind')] || ''), String(r[c('region')] || ''), String(r[c('city')] || ''), now);
+        sq_set_(tab, i + 1, c, { planned_send_ist: "'" + Utilities.formatDate(planned, SENDQ.IST, 'yyyy-MM-dd HH:mm') });
+      }
+      if (planned < new Date(now.getTime() - 3 * 3600000)) {
+        // Starred long after the planned morning: move to the recipient's next morning.
+        planned = sq_plan_(String(r[c('kind')] || ''), String(r[c('region')] || ''), String(r[c('city')] || ''), now);
+        sq_set_(tab, i + 1, c, { planned_send_ist: "'" + Utilities.formatDate(planned, SENDQ.IST, 'yyyy-MM-dd HH:mm') });
+      }
+      if (status !== 'scheduled') sq_set_(tab, i + 1, c, { status: 'scheduled' });
+      if (now < planned) continue;
       try {
         draft.send();
         sent++;

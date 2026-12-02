@@ -63,7 +63,7 @@ mention coffee or visiting their office, and the ask is with "us" (Harsh and Alo
   Europe/UK: UK spelling.
 - Never claim anything about data location, GDPR or other regulations (see approved claims).
 - If the research shows the company has no office in any Settings `icp_locations` city, do not draft.
-- Sending time: Harsh ticks `approve` in the Send queue tab and ScheduledSender.gs sends at the recipient's morning; for reference, list USA/Europe drafts separately in the end-of-day summary. If sending by hand, use Gmail
+- Sending time: Harsh stars USA/Europe drafts in Gmail and ScheduledSender.gs sends them at the recipient's morning (Indian drafts he sends himself); for reference, list USA/Europe drafts separately in the end-of-day summary. If sending by hand, use Gmail
   "Schedule send" so each lands in the recipient's morning: USA East 19:30-21:30 IST, USA West 22:30-23:30 IST,
   UK/Ireland 13:30-15:30 IST, rest of Europe 12:30-14:30 IST.
 

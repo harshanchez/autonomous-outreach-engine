@@ -146,15 +146,15 @@ and 15 already contacted ... either in the same mail thread or to someone new at
    region's email 2/3 asks and USA/Europe footer. Create the Gmail draft
    (To = the address, CC = `cc_email`), label `Outreach/Slot HH:00`, then set Queue stage `drafted`, `slot`,
    `draft_id`, `thread_id`.
-   **Send queue (every draft: first emails, follow-ups and replies).** Right after creating a draft, append one row
-   to the `Send queue` tab: draft_id (Gmail draft id), queue_id (blank for replies/follow-ups of older contacts),
-   kind (`first`, `second contact`, `follow-up 2/3/4` or `reply`), region (Queue AD; for older contacts derive it
-   from the city), city, company, contact_name, to, subject, open_draft (the draft's Gmail viewUrl), approve FALSE,
-   planned_send_ist blank, status `waiting for approval`, sent_at_ist blank, note blank, added_at now (IST).
-   Never tick `approve` and never send: Harsh ticks it after reading the draft, and the Apps Script
-   `ScheduledSender.gs` sends it at the recipient's local morning (India at once). In step 2, a `Send queue` row
+   **Send queue (USA and Europe drafts only: first emails, follow-ups and replies; Harsh, 2 Dec 2026: "for Indian
+   I don't need the scheduled send option, just the draft is fine i'll send it myself").** Right after creating a
+   USA/Europe draft, append one row to the `Send queue` tab: draft_id (Gmail draft id), queue_id, kind (`first`,
+   `second contact`, `follow-up 2/3/4` or `reply`), region, city, company, contact_name, to, subject, open_draft
+   blank, approve blank, planned_send_ist blank, status `waiting for star`, sent_at_ist blank, note blank,
+   added_at now (IST). Never star, tick or send it yourself: Harsh stars the draft in Gmail after reading it, and
+   the Apps Script `ScheduledSender.gs` sends it at the recipient's local morning. Indian drafts get no row. In step 2, a `Send queue` row
    with status `sent` counts as sent (use its sent_at_ist); `discarded` means the draft was deleted or sent by hand.
-   On every run, also add a Send queue row for any Queue row in stage `drafted` that has none yet.
+   On every run, also add a Send queue row for any USA/Europe Queue row in stage `drafted` that has none yet. In the end-of-day summary, remind Harsh: star USA/Europe drafts to send them at the recipient's morning; send Indian drafts himself.
 7. **Self-check every draft** before leaving it: To filled and matches the Queue row; CC Alok; no banned claims or
    words; no avoid_topics; numbers match the research; first name and company spelled right; 130-180 words. Fix or
    delete and re-draft.
