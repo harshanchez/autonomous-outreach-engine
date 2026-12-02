@@ -24,8 +24,9 @@ same company (see SUPERVISOR.md, "Daily split").
 ### Location
 Delhi NCR (Gurugram, Noida, New Delhi, Faridabad, Ghaziabad) gets the in-person coffee ask; Bengaluru, Mumbai and
 Hyderabad, US hubs (SF Bay Area, NYC, Boston, LA, Seattle, Austin, Chicago, Dallas, Miami, Atlanta, Denver, DC) and
-European hubs (London, Dublin, Amsterdam, Paris, Stockholm, Copenhagen) get a call ask. Germany, Spain, Italy and
-Austria are excluded until legal confirms cold B2B email is allowed there. Region shares: Settings `region_mix`.
+European hubs (London, Dublin, Amsterdam, Paris, Stockholm) get a call ask. Germany, Spain, Italy and
+Austria are excluded until legal confirms cold B2B email is allowed there; Denmark is excluded (Harsh, 2 Dec 2026:
+Danish law needs prior consent even for B2B email). Region shares: Settings `region_mix`.
 
 ### Contacts
 - Priority A (decision makers): CEO, Founder, Co-founder, MD, COO.

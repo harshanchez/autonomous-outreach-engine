@@ -105,7 +105,7 @@ and 15 already contacted ... either in the same mail thread or to someone new at
       organization_locations = that region's cities from Settings `icp_locations`, written as Apollo expects
       (e.g. "Gurugram, India", "Bengaluru, India", "San Francisco, California, United States", "New York, New York,
       United States", "London, United Kingdom", "Amsterdam, Netherlands"), person_locations = the same country.
-      Never source from Germany, Spain, Italy or Austria. Employee ranges for `icp_employees` = 51+ (51-100, 101-200,
+      Never source from Germany, Spain, Italy, Austria or Denmark (Denmark dropped 2 Dec 2026: B2B email needs prior consent there). Employee ranges for `icp_employees` = 51+ (51-100, 101-200,
       201-500, 501-1000, 1001-2000, 2001-5000, 5001-10000, 10001+ — **no upper limit**), person_titles from
       `icp_titles` (C-level, founders, MD, President, Business Head, VP/SVP/EVP, Director, Heads of functions),
       exclude NAICS 5415, 5182, 5112 (IT services / software publishers). Write the region into the Queue `city`
