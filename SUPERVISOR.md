@@ -73,6 +73,9 @@ and 15 already contacted ... either in the same mail thread or to someone new at
 - First emails today F = N + (E − follow-ups drafted today, minimum 0). Slots S = number of `slot_hours_ist`.
   Per slot: base = floor(F/S); the first (F mod S) slots get base+1. Fill each slot with new and second-contact
   leads alternately. Follow-ups are drafted on the 07:30 run so they are ready at 09:00.
+- **Slots by region (Harsh, 2 Dec 2026)** so drafts are ready before each region's morning:
+  09:00-12:00 slots = Europe first, then India; 13:00-15:00 = India; 16:00-17:00 = USA first, then India.
+  If a region has no ready rows for its slots, fill with India.
 
 ## Every run, in this order
 1. **Read** Settings, the four knowledge files, today's Supervisor log rows (to know credits already used today).
@@ -143,6 +146,15 @@ and 15 already contacted ... either in the same mail thread or to someone new at
    region's email 2/3 asks and USA/Europe footer. Create the Gmail draft
    (To = the address, CC = `cc_email`), label `Outreach/Slot HH:00`, then set Queue stage `drafted`, `slot`,
    `draft_id`, `thread_id`.
+   **Send queue (every draft: first emails, follow-ups and replies).** Right after creating a draft, append one row
+   to the `Send queue` tab: draft_id (Gmail draft id), queue_id (blank for replies/follow-ups of older contacts),
+   kind (`first`, `second contact`, `follow-up 2/3/4` or `reply`), region (Queue AD; for older contacts derive it
+   from the city), city, company, contact_name, to, subject, open_draft (the draft's Gmail viewUrl), approve FALSE,
+   planned_send_ist blank, status `waiting for approval`, sent_at_ist blank, note blank, added_at now (IST).
+   Never tick `approve` and never send: Harsh ticks it after reading the draft, and the Apps Script
+   `ScheduledSender.gs` sends it at the recipient's local morning (India at once). In step 2, a `Send queue` row
+   with status `sent` counts as sent (use its sent_at_ist); `discarded` means the draft was deleted or sent by hand.
+   On every run, also add a Send queue row for any Queue row in stage `drafted` that has none yet.
 7. **Self-check every draft** before leaving it: To filled and matches the Queue row; CC Alok; no banned claims or
    words; no avoid_topics; numbers match the research; first name and company spelled right; 130-180 words. Fix or
    delete and re-draft.
