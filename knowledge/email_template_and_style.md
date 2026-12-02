@@ -49,8 +49,11 @@ The template above is for **Delhi NCR**. Swap only the meeting ask, the follow-u
 | Region | Email 1 ask | Email 2 ask | Email 3 offer |
 |---|---|---|---|
 | Delhi NCR | Worth a coffee with Alok at your {city} office? We'll bring the questions, you bring the bottlenecks. | Would a coffee with Alok next week work? | Alok and I are happy to come by your office whenever suits you. |
-| Bengaluru, Mumbai, Hyderabad | Worth a coffee with Alok when he's next in {city}, or a quick call before that? We'll bring the questions, you bring the bottlenecks. | Would a 20-minute call with Alok next week work? | Alok and I are happy to set up a call, or meet when we're next in {city}. |
-| USA, Europe | Worth a 20-minute video call with Alok, our CEO? We'll bring the questions, you bring the bottlenecks. | Would a 20-minute video call with Alok next week work? | Alok and I are happy to set up a short call at a time that suits you. |
+| Bengaluru, Mumbai, Hyderabad | Worth a 20-minute call with us? We'll bring the questions, you bring the bottlenecks. | Would a 20-minute call with us next week work? | We're happy to set up a short call whenever suits you. |
+| USA, Europe | Worth a 20-minute video call with us? We'll bring the questions, you bring the bottlenecks. | Would a 20-minute video call with us next week work? | We're happy to set up a short video call at a time that suits you. |
+
+Harsh (2 Dec 2026): "Meeting ask is with us, coffee line is only suitable for Delhi NCR." Outside Delhi NCR never
+mention coffee or visiting their office, and the ask is with "us" (Harsh and Alok), not Alok alone.
 
 - **USA and Europe only, every email (1-4):** after the signature add a blank line, then
   `{postal_address from Settings}` and the line `If this isn't relevant, just reply "no" and I won't write again.`

@@ -32,7 +32,7 @@ tab and your alert emails.
 ## Where everything is
 - **Leads DB (Google Sheet)** `1AUp8InhN1E2GF1-vMcPdW1qNxLQpif3HKrmyctnd8e8`
   - `Settings` — key/value; read it first every run.
-  - `Queue` — one row per lead (columns A:AC; W = linkedin_url, X = lead_type `new` or `second contact`,
+  - `Queue` — one row per lead (columns A:AD; AD = region: `India NCR`, `India metro` (Bengaluru, Mumbai, Hyderabad), `USA` or `Europe` — always fill it when adding a row, the region agents route on it; W = linkedin_url, X = lead_type `new` or `second contact`,
     Y = related_contact: for a second contact, the email of the person already written to at that company; Z-AC = Fit Analyst score, verdict, reasons, time). Stages: `candidate` → `researched` → `ready` (has verified email) → `drafted` →
     `sent`; or `email needed`, `rejected`, `discarded` (draft deleted unsent), `bounced`.
   - `Sent` — every email that actually went out (A:K = draft_id, company_id, contact_id, contact_email,
@@ -58,8 +58,8 @@ You are started at 07:30, 08:30, … 16:30. Each run prepares the batch for the 
 
 ## Daily split: new companies vs companies already contacted (Harsh, 2 Dec 2026: "the split should be like 15 new
 and 15 already contacted ... either in the same mail thread or to someone new at the same company")
-- **New** N = round(T × `new_share_of_target`) (15 when T = 30): first emails to companies never contacted.
-- **Existing** E = T − N (15 when T = 30): touches to companies already emailed, filled in this order:
+- **New** N = round(T × `new_share_of_target`) (35 when T = 50): first emails to companies never contacted.
+- **Existing** E = T − N (15 when T = 50): touches to companies already emailed, filled in this order:
   1. **Follow-ups due today** (email 2/3/4 in the same thread, step 4). They count toward E. If more are due than
      E, still draft them all up to `followups_max_per_day` — a due follow-up is never skipped.
   2. **Second contacts** for the rest of E (E minus today's follow-ups): a first email to a *different* senior
@@ -125,7 +125,7 @@ and 15 already contacted ... either in the same mail thread or to someone new at
       mail addresses myself").** The 15:30 and 16:30 runs always do this, even when today's target is met:
       make sure the Queue holds the next workday's first-email leads, researched but not yet drafted: **N new
       companies** plus **second contacts** for E minus the follow-ups due that day (count Conversations rows whose
-      due_date is that day). With T = 30 that is 15 new + up to 15 second contacts. The 15:30 run sources and researches about half; the 16:30 run completes the
+      due_date is that day). With T = 50 that is 35 new + up to 15 second contacts (fewer when follow-ups are due). The 15:30 run sources and researches about half; the 16:30 run completes the
       rest. Do **not** spend Apollo reveals on them at this point: set stage `email needed`. For each one fill:
       `contact_name` (full name — confirm the surname by web search if Apollo's search hides it), `title`,
       `company`, `domain`, `city`, `industry`, `linkedin_url` (column W, if found), `hook`, `research_notes`,
@@ -139,7 +139,7 @@ and 15 already contacted ... either in the same mail thread or to someone new at
    {city} office? We'll bring the questions, you bring the bottlenecks."; other Indian metros and USA/Europe: the call
    asks); signature from Settings; for USA/Europe the postal address and opt-out line after the signature;
    subject under 8 words, a question or hook, no Olbrain/Agent OS/AI/faster/better/Re:). If the contact's first name
-   is Alok, write "our CEO, Alok Gotam" in the ask. City unknown → "your office". Follow-ups (step 4) use the same
+   is Alok, write "our CEO, Alok Gotam" in the ask (Delhi NCR only; elsewhere the ask is "with us"). City unknown → "your office". Follow-ups (step 4) use the same
    region's email 2/3 asks and USA/Europe footer. Create the Gmail draft
    (To = the address, CC = `cc_email`), label `Outreach/Slot HH:00`, then set Queue stage `drafted`, `slot`,
    `draft_id`, `thread_id`.
