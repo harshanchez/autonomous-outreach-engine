@@ -61,8 +61,8 @@ The template above is for **Delhi NCR**. Swap only the meeting ask, the follow-u
 - Never claim anything about data location, GDPR or other regulations (see approved claims).
 - If the research shows the company has no office in any Settings `icp_locations` city, do not draft.
 - Sending time is Harsh's: in the end-of-day summary, list USA/Europe drafts separately and suggest Gmail
-  "Schedule send" (USA East: 19:30-21:30 IST; USA West: 22:30 IST or next morning 08:00 IST is too late, so schedule
-  for 22:30-23:30 IST; Europe: 13:30-15:30 IST).
+  "Schedule send" so each lands in the recipient's morning: USA East 19:30-21:30 IST, USA West 22:30-23:30 IST,
+  UK/Ireland 13:30-15:30 IST, rest of Europe 12:30-14:30 IST.
 
 ## Style rules
 - 130-180 words in the body (USA/Europe footer not counted). Plain text; the three bullets use "•".
