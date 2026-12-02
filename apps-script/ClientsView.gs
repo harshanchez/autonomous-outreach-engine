@@ -26,6 +26,7 @@ const CLIENTS = {
   TAB: 'Clients',
   PROFILES_TAB: 'Client profiles',
   OWN_DOMAIN: 'olbrain.com',
+  OWNER: 'harsh.vijay@olbrain.com', // the inbox this script reads
   EXCERPT_CHARS: 220,
   THREADS_PER_CONTACT: 5,
 };
@@ -57,7 +58,7 @@ function refreshClients() {
     const email = cv_clean_(r.contact_email).toLowerCase();
     if (!email || email.indexOf('@') < 0) return;
     const when = cv_toDate_(r.sent_at);
-    const p = people[email] || { email, sentCompany: cv_clean_(r.company_id), sentName: cv_clean_(r.contact_id), first: when, status: cv_clean_(r.status) };
+    const p = people[email] || { email, sentCompany: cv_clean_(r.company_id), sentName: cv_clean_(r.contact_id), first: when, status: cv_clean_(r.status), sentBy: cv_clean_(r.approved_by) };
     if (when && (!p.first || when < p.first)) p.first = when;
     people[email] = p;
   });
@@ -96,10 +97,11 @@ function refreshClients() {
       c.emails_sent || '',
       c.replies || '',
       cv_fmtDate_(p.first),
-      latest.when || cv_clean_(c.last_inbound) || cv_clean_(c.last_outbound),
-      latest.text || '',
+      latest.when || cv_day_(c.last_inbound) || cv_day_(c.last_outbound),
+      latest.text || (p.sentBy && p.sentBy.indexOf(CLIENTS.OWNER) < 0
+        ? `Emailed by ${p.sentBy} from their own mailbox; the thread is not in this inbox.` : ''),
       cv_clean_(c.next_action),
-      cv_clean_(c.due_date),
+      cv_day_(c.due_date),
       cv_clean_(c.thread_link) || latest.link || '',
       others.join(', '),
       notes[p.email] || '',
@@ -157,7 +159,11 @@ function cv_stripQuoted_(body) {
     if (/^On .+wrote:\s*$/.test(line) || /^-{2,}\s*Original Message/i.test(line) || /^From: .+/.test(line)) break;
     keep.push(line);
   }
-  const text = keep.join(' ').replace(/\s+/g, ' ').trim();
+  let text = keep.join(' ').replace(/\s+/g, ' ').trim();
+  // Quoted history that wraps over several lines ("On Fri, 27 Nov 2026 at 10:02, Harsh ... wrote:"),
+  // and the sign-off, are cut off so only the new message remains.
+  text = text.split(/\s+On (Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*,? /)[0];
+  text = text.split(/\s+(Best|Regards|Thanks|Warm regards),?\s+(Harsh|Alok)\b/)[0].trim();
   return text.length > CLIENTS.EXCERPT_CHARS ? text.slice(0, CLIENTS.EXCERPT_CHARS).trim() + '…' : text;
 }
 
@@ -187,6 +193,8 @@ function cv_byEmail_(rows, key) {
 }
 
 function cv_clean_(v) { return v === null || v === undefined ? '' : String(v).trim(); }
+/** A sheet cell that may hold a Date (Sheets turns '2026-12-07' into a date) as 'yyyy-MM-dd'. */
+function cv_day_(v) { return v instanceof Date ? Utilities.formatDate(v, CLIENTS.TZ, 'yyyy-MM-dd') : cv_clean_(v); }
 function cv_looksLikeId_(s) { return /^(B1-|C-B2-|P-B2-|B1-P-|Q-\d|r-?\d)/.test(String(s)); }
 function cv_addrOf_(s) { const m = String(s || '').match(/<([^>]+)>/); return (m ? m[1] : String(s || '')).trim().toLowerCase(); }
 function cv_nameOf_(s) { const m = String(s || '').match(/^\s*"?([^"<]+?)"?\s*</); return m ? m[1].trim() : ''; }
