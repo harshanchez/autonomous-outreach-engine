@@ -43,9 +43,30 @@ Client Solutions Engineer, Olbrain
 ```
 (Since 26 Nov 2026 emails are written and signed by Harsh, with Alok in CC. Emails 2-4 end "Best, Harsh"; email 2 asks for "a coffee with Alok".)
 
+## Region rules (Harsh, 2 Dec 2026: leads now also from Bengaluru, Mumbai, Hyderabad, US hubs and European hubs)
+The template above is for **Delhi NCR**. Swap only the meeting ask, the follow-up asks and the footer by region:
+
+| Region | Email 1 ask | Email 2 ask | Email 3 offer |
+|---|---|---|---|
+| Delhi NCR | Worth a coffee with Alok at your {city} office? We'll bring the questions, you bring the bottlenecks. | Would a coffee with Alok next week work? | Alok and I are happy to come by your office whenever suits you. |
+| Bengaluru, Mumbai, Hyderabad | Worth a coffee with Alok when he's next in {city}, or a quick call before that? We'll bring the questions, you bring the bottlenecks. | Would a 20-minute call with Alok next week work? | Alok and I are happy to set up a call, or meet when we're next in {city}. |
+| USA, Europe | Worth a 20-minute video call with Alok, our CEO? We'll bring the questions, you bring the bottlenecks. | Would a 20-minute video call with Alok next week work? | Alok and I are happy to set up a short call at a time that suits you. |
+
+- **USA and Europe only, every email (1-4):** after the signature add a blank line, then
+  `{postal_address from Settings}` and the line `If this isn't relevant, just reply "no" and I won't write again.`
+  If Settings `postal_address` is empty, do not draft USA/Europe emails at all (US CAN-SPAM needs it).
+- **Language:** India: Indian business English. USA: US spelling (organize, program), no Indian terms (lakh, crore:
+  convert to million/billion only if the source gives the converted figure, else describe without the number).
+  Europe/UK: UK spelling.
+- Never claim anything about data location, GDPR or other regulations (see approved claims).
+- If the research shows the company has no office in any Settings `icp_locations` city, do not draft.
+- Sending time is Harsh's: in the end-of-day summary, list USA/Europe drafts separately and suggest Gmail
+  "Schedule send" (USA East: 19:30-21:30 IST; USA West: 22:30 IST or next morning 08:00 IST is too late, so schedule
+  for 22:30-23:30 IST; Europe: 13:30-15:30 IST).
+
 ## Style rules
-- 130-180 words in the body. Plain text; the three bullets use "•".
-- Confident, warm, specific. Indian business English. No hype.
+- 130-180 words in the body (USA/Europe footer not counted). Plain text; the three bullets use "•".
+- Confident, warm, specific. No hype. Spelling per the region rules above.
 - Never use: "revolutionise", "game-changer", "cutting-edge", "synergy", "leverage", "bureaucratic", "I hope this email finds you well", exclamation marks, emojis.
 - Use the first name and the company name exactly as in the research.
 - Only Olbrain claims from the approved claims file. Prospect facts only from the research.

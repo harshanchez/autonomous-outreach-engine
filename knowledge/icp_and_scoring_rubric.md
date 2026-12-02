@@ -3,7 +3,8 @@
 Used by: Fit Analyst (scores), Reviewer (checks the score holds), Outreach Console (explains scores).
 
 ## Who we target
-Indian companies, 51-5,000 employees, growing fast enough that repetitive work (approvals, reports, follow-ups,
+Companies in India (Delhi NCR, Bengaluru, Mumbai, Hyderabad), the USA and Europe's business hubs (see Settings
+`icp_locations`; widened by Harsh on 2 Dec 2026), 51+ employees, growing fast enough that repetitive work (approvals, reports, follow-ups,
 documentation, handovers, onboarding, routine queries) is piling up across departments. Agent OS is sold to the
 whole company, so the buyer is a decision maker, not a single team.
 
@@ -21,7 +22,10 @@ same company (see SUPERVISOR.md, "Daily split").
 3. Other fast-growing Indian companies with several departments (SaaS, healthcare chains, education, logistics, D2C at scale)
 
 ### Location
-Delhi NCR (Gurugram, Noida, New Delhi, Faridabad) is preferred, because the ask is a coffee at their office with Alok.
+Delhi NCR (Gurugram, Noida, New Delhi, Faridabad, Ghaziabad) gets the in-person coffee ask; Bengaluru, Mumbai and
+Hyderabad, US hubs (SF Bay Area, NYC, Boston, LA, Seattle, Austin, Chicago, Dallas, Miami, Atlanta, Denver, DC) and
+European hubs (London, Dublin, Amsterdam, Paris, Stockholm, Copenhagen) get a call ask. Germany, Spain, Italy and
+Austria are excluded until legal confirms cold B2B email is allowed there. Region shares: Settings `region_mix`.
 
 ### Contacts
 - Priority A (decision makers): CEO, Founder, Co-founder, MD, COO.
@@ -31,7 +35,7 @@ Delhi NCR (Gurugram, Noida, New Delhi, Faridabad) is preferred, because the ask 
 - Fewer than 50 employees, or no working website
 - Government bodies and PSUs; companies in insolvency
 - IT services vendors and companies whose core business is selling AI agents or automation software
-- Companies headquartered and operating only outside India
+- Companies with no office in any Settings `icp_locations` city
 - Companies already contacted (any contact in the Sent tab) unless the stage is an escalation
 
 ## Fit score (0-100)
@@ -43,7 +47,7 @@ Six fixed fields. Each needs evidence from the research; no evidence = 0 for tha
 | size_band | 0-15 | 15 = 51-5,000 employees, 8 = 20-50 or 5,001-20,000, 0 = outside or unknown |
 | automation_need | 0-25 | 25 = several departments with clear repetitive load (many branches, multiple business lines, heavy compliance/documentation, fast hiring), 15 = one clear area, 5 = weak signs |
 | buying_signal | 0-20 | Recent funding round, unicorn or IPO plans (10), expansion: new branches, markets, acquisition (5), hiring at scale or a leader focused on AI/digital transformation (5) |
-| office_reachable | 0-10 | 10 = office in Delhi NCR, 5 = another Indian metro, 0 = unknown |
+| office_reachable | 0-10 | 10 = office in any Settings `icp_locations` city, 0 = unknown or elsewhere |
 | contact_quality | 0-10 | 10 = priority A contact with an email, 5 = priority B contact with an email, 0 = no email yet |
 
 - **60 or more:** stage `fit done` (goes to the Sales Writer).

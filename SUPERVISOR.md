@@ -92,12 +92,17 @@ and 15 already contacted ... either in the same mail thread or to someone new at
    Alok. Label `Outreach/Follow-ups`.
 5. **Queue health.** Need = per-slot count for the next slot (plus, on the 07:30 run, enough `ready` leads for the
    whole day: T + 20% buffer). If `ready` < need, top up in this order:
-   a. **Source new companies** with `apollo_mixed_people_api_search` (free): organization_locations = Settings
-      `icp_locations` (as "Gurugram, India", "New Delhi, India", "Noida, India", "Faridabad, India",
-      "Ghaziabad, India"), employee ranges for `icp_employees` = 51+ (51-100, 101-200, 201-500, 501-1000,
-      1001-2000, 2001-5000, 5001-10000, 10001+ — **no upper limit**), person_titles from `icp_titles` (C-level,
-      founders, MD, President, Business Head, VP/SVP/EVP, Director, Heads of functions), person_locations ["India"],
-      exclude NAICS 5415, 5182, 5112 (IT services / software publishers). Page through results; skip anyone failing
+   a. **Source new companies** with `apollo_mixed_people_api_search` (free). Split the day's N new companies by
+      Settings `region_mix` (Delhi NCR / other Indian metros / USA / Europe) and run one search per region:
+      organization_locations = that region's cities from Settings `icp_locations`, written as Apollo expects
+      (e.g. "Gurugram, India", "Bengaluru, India", "San Francisco, California, United States", "New York, New York,
+      United States", "London, United Kingdom", "Amsterdam, Netherlands"), person_locations = the same country.
+      Never source from Germany, Spain, Italy or Austria. Employee ranges for `icp_employees` = 51+ (51-100, 101-200,
+      201-500, 501-1000, 1001-2000, 2001-5000, 5001-10000, 10001+ — **no upper limit**), person_titles from
+      `icp_titles` (C-level, founders, MD, President, Business Head, VP/SVP/EVP, Director, Heads of functions),
+      exclude NAICS 5415, 5182, 5112 (IT services / software publishers). Write the region into the Queue `city`
+      cell with the city (e.g. "Austin, USA", "London, UK"). If Settings `postal_address` is empty, still source and
+      research USA/Europe leads but leave them at `researched` (they are drafted once the address is filled). Page through results; skip anyone failing
       rule 4; one person per new company; prefer the most senior title available. Any industry with several
       departments and repetitive work qualifies (finance first, then multi-business groups, then others). For
       companies over 5,000 staff, a business-unit, function or digital head is often the better first contact than
@@ -129,10 +134,13 @@ and 15 already contacted ... either in the same mail thread or to someone new at
       best leads first); still blank after that → it stays `email needed` and goes in the alert.
 6. **Draft the slot.** Take the oldest `ready` rows up to the per-slot count. For each, write email 1 exactly to
    `knowledge/email_template_and_style.md` (Hi {first name}; 2-3 sentence hook from the research; "At Olbrain, we
-   built Agent OS…"; the three bullets tailored per `knowledge/fit_map.md`; optional role line; "Worth a coffee with
-   Alok at your {city} office? We'll bring the questions, you bring the bottlenecks."; signature from Settings;
+   built Agent OS…"; the three bullets tailored per `knowledge/fit_map.md`; optional role line; the meeting ask for
+   the prospect's region from "Region rules" in the template file (Delhi NCR: "Worth a coffee with Alok at your
+   {city} office? We'll bring the questions, you bring the bottlenecks."; other Indian metros and USA/Europe: the call
+   asks); signature from Settings; for USA/Europe the postal address and opt-out line after the signature;
    subject under 8 words, a question or hook, no Olbrain/Agent OS/AI/faster/better/Re:). If the contact's first name
-   is Alok, write "a coffee with our CEO, Alok Gotam". City unknown → "your office". Create the Gmail draft
+   is Alok, write "our CEO, Alok Gotam" in the ask. City unknown → "your office". Follow-ups (step 4) use the same
+   region's email 2/3 asks and USA/Europe footer. Create the Gmail draft
    (To = the address, CC = `cc_email`), label `Outreach/Slot HH:00`, then set Queue stage `drafted`, `slot`,
    `draft_id`, `thread_id`.
 7. **Self-check every draft** before leaving it: To filled and matches the Queue row; CC Alok; no banned claims or
