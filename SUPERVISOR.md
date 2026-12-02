@@ -124,6 +124,14 @@ and 15 already contacted ... either in the same mail thread or to someone new at
       `web-crawler` (an address printed next to the person's name on the company site, a filing or a press release;
       email_source `web`, email_status `published: <url>`) → otherwise stage `email needed`. If Apollo says the person left or the title changed, re-check the contact
       before drafting. Verified address → stage `ready`, `email_source`, `email_status`.
+   c2. **When today's Apollo reveals are used up (Harsh, 2 Dec 2026: "if apollo runs out, use apollo to discover the
+      clients, and i'll use hunter here manually to find mails").** Do NOT stop sourcing. Keep using the free
+      `apollo_mixed_people_api_search` to discover enough prospects to fill the rest of today's slots (plus the
+      usual next-workday prep), research them as in step 5b, and set stage `email needed`. In the same run, create
+      an alert draft to Harsh, subject `Outreach supervisor: N prospects need emails`, with one line per prospect:
+      full name, title, company, website domain, city, LinkedIn URL (if found), one-line hook. Harsh finds the
+      addresses (Hunter on his PC, or by hand) and types them into the Queue `email` column with `email_source`
+      `manual` or `hunter`; the next run drafts them. Never guess an address yourself.
    d. **Next-workday prep (Harsh, 30 Nov 2026: "find 30 prospects, give me their information and i'll find the
       mail addresses myself").** The 15:30 and 16:30 runs always do this, even when today's target is met:
       make sure the Queue holds the next workday's first-email leads, researched but not yet drafted: **N new
