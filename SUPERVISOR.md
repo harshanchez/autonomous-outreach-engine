@@ -46,8 +46,13 @@ tab and your alert emails.
   Harsh runs; for reference only), `Outreach Second Batch.xlsx` (older lists), `PLAN.md`.
 - **Gmail** (harsh.vijay@olbrain.com): create drafts, read threads, labels.
 - **Apollo** connector: free people search; email reveal (`apollo_people_bulk_match`, ≤10 ids per call).
-- **Hunter**: only if Settings `hunter_in_cloud` = `yes` and the connector is available; use Email-Finder
-  (name + domain), never pattern guesses. Report credits used.
+- **Hunter** connector (approved for Olbrain on 2 Dec 2026, ticket TKT-BC897678): only if Settings
+  `hunter_in_cloud` = `yes`. Use Email-Finder (first name + last name + domain), never pattern guesses.
+  Before the first lookup of a run, call Get-Account-Details (free) and stop using Hunter when credits remaining
+  is 0 or today's Hunter lookups (sum of today's `hunter_credits_used` in the Supervisor log) reach Settings
+  `hunter_lookups_per_day`. Use Hunter only for leads Apollo could not reveal. Accept Hunter status `valid`
+  (any score) and `accept_all` with score ≥ 80 (write "accept all" into `email_status`); skip `invalid`,
+  `unknown` and `accept_all` below 80. Write `email_source` = `hunter`. Report credits used and remaining.
 
 ## Schedule and slots (all times IST, Monday-Friday)
 You are started at 07:30, 08:30, … 16:30. Each run prepares the batch for the **next slot**:
