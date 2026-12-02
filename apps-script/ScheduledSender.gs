@@ -59,6 +59,7 @@ function sendScheduled() {
 
     for (let i = 1; i < values.length; i++) {
       const r = values[i];
+      if (!String(r[c('draft_id')] || '').trim()) continue;   // empty row (tick box only)
       const status = String(r[c('status')] || '').toLowerCase();
       if (status === 'sent' || status === 'discarded' || status === 'failed') continue;
       const approved = r[c('approve')] === true || String(r[c('approve')]).toUpperCase() === 'TRUE';
@@ -160,7 +161,9 @@ function setupSendQueue() {
   tab.getRange(1, 1, 1, SENDQ_HEADERS.length).setValues([SENDQ_HEADERS]).setFontWeight('bold');
   tab.setFrozenRows(1);
   const approveCol = SENDQ_HEADERS.indexOf('approve') + 1;
-  tab.getRange(2, approveCol, tab.getMaxRows() - 1, 1).insertCheckboxes();
+  // Tick-box rule only (no FALSE values), so empty rows stay empty and new rows append right after the last draft.
+  tab.getRange(2, approveCol, tab.getMaxRows() - 1, 1)
+    .setDataValidation(SpreadsheetApp.newDataValidation().requireCheckbox().build());
 }
 
 function installSendTrigger() {
