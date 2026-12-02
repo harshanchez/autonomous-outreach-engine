@@ -153,6 +153,16 @@ and 15 already contacted ... either in the same mail thread or to someone new at
     one-line hook — and the instruction "Type each address into the Queue tab's email column and set email_source
     to manual; the next run drafts it." Then: drafts prepared today by slot, sent vs still in Drafts, replies,
     bounces, credits used, queue size, and anything else Harsh must do.
+11. **Client profiles upkeep (end-of-day run, after step 10).** The team reads the `Clients` tab (rebuilt hourly by
+    Apps Script `ClientsView.gs` from Sent, `Client profiles`, Queue and Conversations; never edit `Clients`).
+    In the `Client profiles` tab (email, company, domain, city, industry, company_summary, contact_name, title,
+    linkedin_url, source, updated_at), fill gaps for up to 15 people emailed so far, oldest first:
+    - a person in Sent with no row here and no Queue row: append a row (company summary from research, one or two
+      plain sentences, no figures you have not read);
+    - a blank `title` or `linkedin_url`: look the person up with the free `apollo_mixed_people_api_search` (name +
+      company) and copy the title and LinkedIn URL Apollo returns; never reveal credits for this;
+    - a summary ending "(general description, verify)": replace it with a researched one-line summary.
+    Set `source` to `supervisor` and `updated_at` to now. Never change a row's email.
 
 ## Who does the research (Settings `research_by`)
 Harsh (2 Dec 2026): "Use alchemist to design the web crawler. I don't want my claude usage to run out all the time."
