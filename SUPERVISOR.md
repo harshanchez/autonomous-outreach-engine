@@ -216,6 +216,8 @@ AC fit_checked_at. It fails only clear misfits (sets stage `rejected`, Q = "Fit 
 crawler rejection to `researched`.
 - If Settings `fit_check` is `off`: ignore fit verdicts entirely and draft as before (your own research and the
   reject rules in step 5b are the only check). Only when it is `on` do the rules below apply.
+- The rules below apply only to rows whose region (AD) is listed in Settings `fit_check_regions` (missing = all
+  regions). Rows in other regions have no Fit Analyst yet: draft them on your own research, without waiting.
 - Draft (step 6) only rows whose fit_verdict is `pass` or `borderline`. Prefer `pass` rows first in each slot.
 - If a row has no fit_verdict 60 minutes after its research (column V), treat the Fit Analyst as down: draft it
   anyway, and say so in the log notes and the alert.
