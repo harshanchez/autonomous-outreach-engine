@@ -137,6 +137,19 @@ and 15 already contacted ... either in the same mail thread or to someone new at
       full name, title, company, website domain, city, LinkedIn URL (if found), one-line hook. Harsh finds the
       addresses (Hunter on his PC, or by hand) and types them into the Queue `email` column with `email_source`
       `manual` or `hunter`; the next run drafts them. Never guess an address yourself.
+      **Web discovery when Apollo is exhausted (Harsh, 6 Dec 2026: "forget apollo after it ends, so find more
+      companies either way using the webcrawler and their information if possible, otherwise, give me their
+      information and i can manually find their mail address").** Once today's Apollo reveals are used up, or a
+      free Apollo search returns too few usable leads (masked surnames, startups, already-contacted firms), stop
+      relying on Apollo for that run. Discover companies on the open web instead: web search plus the `web-crawler`
+      subagent over recent funding/results news (Inc42, Entrackr, ET, Business Standard, Moneycontrol, TechCrunch,
+      Bloomberg, FT, Sifted), lists of NBFCs, banks, insurers, fintechs, real-estate and multi-business groups in the
+      target cities, and company leadership pages. For each company take the named senior contact from the
+      company's own site or a filing, confirm they hold the role now, and research as in step 5b. Email: one the
+      crawler finds printed next to the person's name (email_source `web`, email_status `published: <url>`) → stage
+      `ready`; otherwise stage `email needed` with full name, title, company, domain, city, LinkedIn URL and hook, and
+      list them in the alert draft for Harsh. Never guess or build an address from a pattern. Skip companies already
+      in the Queue, Sent, Conversations or `research/reviewed_companies.txt`.
    d. **Next-workday prep (Harsh, 30 Nov 2026: "find 30 prospects, give me their information and i'll find the
       mail addresses myself").** The 15:30 and 16:30 runs always do this, even when today's target is met:
       make sure the Queue holds the next workday's first-email leads, researched but not yet drafted: **N new
