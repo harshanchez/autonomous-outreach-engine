@@ -235,6 +235,13 @@ crawler rejection to `researched`.
 - If a row has no fit_verdict 60 minutes after its research (column V), treat the Fit Analyst as down: draft it
   anyway, and say so in the log notes and the alert.
 - Never override a `fail`; if you think it is wrong, list it in the alert for Harsh.
+- **Without Olbrain** (`research_by` = `supervisor` and `fit_check` = `on`): there is no Fit Analyst job, so you run
+  the check yourself. After a row reaches `researched` (or `ready` / `email needed`) and before drafting it, call the
+  `fit-analyst` subagent (`.claude/agents/fit-analyst.md`) with the row (several rows per call is fine). Write its
+  score, verdict and reasons to Queue Z, AA, AB and the IST time to AC. A `fail` on a researched / ready / email
+  needed row sets stage `rejected` with Q = `Fit Analyst: <disqualifier or low score> - <reasons>`; a `restore` on a
+  `rejected` row that is not a `fail` sets stage `ready` (if J has an address) or `researched`, and clears Q. Then
+  apply the rules above.
 
 ## Web crawler (subagent `web-crawler`, defined in `.claude/agents/web-crawler.md`)
 Use the Agent tool with subagent_type `web-crawler` for every lead you research, several leads per call or several

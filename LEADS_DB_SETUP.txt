@@ -1,0 +1,231 @@
+LEADS DB SHEET - SETUP GUIDE
+============================
+
+What this is
+------------
+The Leads DB is the Google Sheet the outreach supervisor reads and writes on every run:
+settings, the lead queue, every email sent, every conversation, the do-not-contact list
+and the run log. The copy in this folder is a backup. The agent never reads a file from
+this folder; it only works with a live Google Sheet. To run this project from this copy,
+turn the file back into a Google Sheet and point the supervisor at it, as below.
+
+The file has people's names and email addresses in it. Keep this folder and any GitHub
+repo it goes into PRIVATE, or add the sheet file to .gitignore.
+
+
+STEP 1 - Turn the file into a Google Sheet
+------------------------------------------
+1. Open drive.google.com with the Google account the agent will use (the same account
+   that is connected to Gmail and Google Sheets in Claude, at claude.ai > Settings >
+   Connectors).
+2. New > File upload > pick the Leads DB file from this folder.
+3. Right-click the uploaded file > Open with > Google Sheets.
+4. If the file is .xlsx: File > Save as Google Sheets. Work only in that new Google
+   Sheets copy, and delete the uploaded .xlsx from Drive so you don't edit the wrong one.
+5. Rename it: "Olbrain Outreach - Leads DB".
+
+
+STEP 2 - Check the tabs
+-----------------------
+The tab names must match these EXACTLY (capitals and spaces included). The agent
+finds tabs by name.
+
+  Tab name            Who writes it              What it holds
+  ------------------  -------------------------  -------------------------------------------
+  Settings            you                        key/value switches (Step 4)
+  Queue               supervisor                 one row per lead, from found to sent
+  Sent                supervisor                 every email that actually went out
+  Conversations       Apps Script (hourly)       where each email thread stands
+  Suppression         you + supervisor           people/domains/companies never to contact
+  Supervisor log      supervisor                 one row per supervisor run
+  Send queue          supervisor + Apps Script   USA/Europe drafts waiting for a timed send
+  Clients             Apps Script (hourly)       team view of everyone emailed (don't edit)
+  Client profiles     supervisor                 company + contact details for the Clients view
+  Reviewed companies  you                        companies already looked at; never source again
+  Companies, Contacts, Import batches, Drafts    older pipeline; not used now, keep them
+
+
+STEP 3 - Check the header rows (row 1 of each tab)
+--------------------------------------------------
+Row 1 must have these column names in this order, starting in column A. The agent
+looks columns up by position, so don't insert, delete or reorder columns.
+
+Settings (A-C):
+  key | value | what it does
+
+Queue (A-AD, 30 columns):
+  A queue_id        B added_at        C company          D domain
+  E city            F industry        G contact_name     H title
+  I apollo_person_id J email          K email_source     L email_status
+  M hook            N research_notes  O avoid_topics     P stage
+  Q reject_reason   R slot            S draft_id         T thread_id
+  U sent_at         V updated_at      W linkedin_url     X lead_type
+  Y related_contact Z fit_score       AA fit_verdict     AB fit_reasons
+  AC fit_checked_at AD region
+  - stage (P): candidate > researched > ready > drafted > sent,
+    or email needed / rejected / discarded / bounced
+  - lead_type (X): new  or  second contact
+  - region (AD): India NCR / India metro / USA / Europe
+
+Sent (A-K):
+  draft_id | company_id | contact_id | contact_email | instantly_campaign_id |
+  instantly_lead_id | approved_by | approved_at | sent_at | status | error
+
+Conversations (A-P):
+  contact_email | company | contact_name | status | next_action | due_date |
+  first_sent | last_outbound | last_inbound | emails_sent | replies |
+  others_in_thread | new_domains | last_reply_snippet | thread_link | checked_at
+
+Suppression (A-E):
+  value | type | reason | added_by | added_at
+  (value = an email address, a domain like example.com, or a company name)
+
+Supervisor log (A-L):
+  run_at_ist | run_type | slot | new_drafts | followup_drafts | reply_drafts |
+  queue_ready_after | email_needed | apollo_credits_used | hunter_credits_used |
+  sent_logged | notes_and_alerts
+
+Send queue (A-P):
+  draft_id | queue_id | kind | region | city | company | contact_name | to |
+  subject | open_draft | approve | planned_send_ist | status | sent_at_ist |
+  note | added_at
+
+Clients (A-T):
+  company | contact_name | title | email | linkedin | city | industry |
+  company_summary | status | emails_sent | replies | first_contacted |
+  last_activity | latest_message | next_action | due_date | thread_link |
+  other_contacts_at_company | team_notes | updated_at
+
+Client profiles (A-K):
+  email | company | domain | city | industry | company_summary | contact_name |
+  title | linkedin_url | source | updated_at
+
+Reviewed companies (A):
+  company
+
+
+STEP 4 - Fill in the Settings tab
+---------------------------------
+Column A = key (don't change these), column B = value (edit these), column C = notes.
+
+Set this FIRST so nothing happens while you set up:
+  paused                  TRUE
+
+Then check each of these:
+  notify_email            where alerts and the end-of-day summary go
+  cc_email                CC on every prospect email (leave empty for none)
+  sender_signature        signature on first emails
+  postal_address          your business postal address; printed under the signature
+                          on USA/Europe emails (US law requires it). While empty,
+                          USA/Europe leads are researched but never drafted.
+  ramp_start_date         a date (YYYY-MM-DD); week 1 starts here
+  daily_target_start      first emails per day (e.g. 50)
+  ramp_step_per_week      how much the target grows each week (0 = fixed)
+  daily_target_max        ceiling for one mailbox (e.g. 50)
+  slot_hours_ist          hours drafts must be ready, e.g. 9,10,11,12,13,14,15,16,17
+  workdays                Mon,Tue,Wed,Thu,Fri
+  new_share_of_target     share of the target for new companies, e.g. 70%
+  existing_share_of_target the rest, e.g. 30% (follow-ups + second contacts)
+  region_mix              e.g. Delhi NCR 30% | other Indian metros 30% | USA 25% | Europe 15%
+  icp_locations           cities/regions to target
+  icp_employees           e.g. 51+
+  icp_titles              senior titles to contact, in order of preference
+  apollo_reveals_per_day  max Apollo email reveals a day (e.g. 10)
+  followups_max_per_day   max follow-up drafts a day (e.g. 30)
+  hunter_in_cloud         yes / no
+  hunter_lookups_per_day  max Hunter lookups a day (e.g. 5)
+
+IMPORTANT if this copy runs WITHOUT Olbrain:
+  research_by             supervisor     (not "alchemist crawler"; there are no
+                                          Olbrain crawler jobs to research leads)
+  fit_check               off            (no Olbrain Fit Analyst to vet leads)
+  fit_check_regions       leave as is; ignored while fit_check is off
+Without Olbrain there is also no Prospector job finding new companies at 13:30. The
+supervisor then sources new companies itself through Apollo's free people search.
+
+
+STEP 5 - Decide what data to keep
+---------------------------------
+Always KEEP:
+  - Suppression          (people who asked not to be contacted must never be emailed)
+  - Sent                 (stops anyone getting a second first email)
+  - Reviewed companies   (stops the agent re-sourcing companies already looked at)
+
+For a clean start, delete rows 2 and below (keep row 1) in:
+  - Queue, Supervisor log, Send queue
+  - Conversations and Clients (the scripts rebuild them within the hour)
+
+WARNING: never run this copy and the original against the SAME Gmail mailbox at the
+same time. Both would draft emails to the same people.
+
+
+STEP 6 - Point the supervisor at the new sheet
+----------------------------------------------
+1. Open the new sheet. Its address looks like
+     https://docs.google.com/spreadsheets/d/XXXXXXXXXXXXXXXXXXXX/edit
+   The long part between /d/ and /edit is the sheet ID. Copy it.
+2. The old ID is 1AUp8InhN1E2GF1-vMcPdW1qNxLQpif3HKrmyctnd8e8. Replace it with the
+   new ID in these files in this folder:
+     - SUPERVISOR.md                ("Where everything is" > Leads DB)
+     - README.md
+     - knowledge\pipeline_guide.md
+   (In VS Code: Ctrl+Shift+H, paste the old ID, paste the new ID, Replace All.)
+3. Commit and push, so the scheduled supervisor reads the new ID from GitHub.
+
+
+STEP 7 - Install the Apps Scripts (inside the sheet)
+----------------------------------------------------
+These run on Google's side, not on Claude. They are in the apps-script folder.
+
+1. In the new sheet: Extensions > Apps Script. A project opens, bound to this sheet.
+2. Delete the sample code in Code.gs. For each file below: click + > Script, give it
+   the name shown, paste the file's whole contents, Save.
+     ConversationTracker   (apps-script\ConversationTracker.gs)
+     ClientsView           (apps-script\ClientsView.gs)
+     ScheduledSender       (apps-script\ScheduledSender.gs)
+3. Pick each function below in the function box at the top and press Run, one at a
+   time. The first one asks for permissions: Review permissions > choose your account >
+   Advanced > Go to project > Allow.
+     trackConversations()     fills Conversations once
+     installTrackerTrigger()  refreshes Conversations every hour
+     installBounceTrigger()   checks bounces every 15 min, 9:00-20:00 IST
+     refreshClients()         fills Clients once
+     installClientsTrigger()  refreshes Clients every hour
+     installSendTrigger()     sends starred USA/Europe drafts at the recipient's morning
+4. Check: the clock icon (Triggers) on the left lists the triggers you installed.
+
+Do NOT install OutreachSender.gs. It belongs to the old pipeline (Drafts tab), and its
+installTrigger() deletes every other trigger in the project.
+
+
+STEP 8 - Give the agent access
+------------------------------
+- The scheduled supervisor uses the Google Sheets and Gmail connectors of your
+  claude.ai account. The Google account behind those connectors must own the sheet or
+  have Editor access to it (Share > add that account > Editor).
+- At claude.ai/code/routines, open the supervisor's scheduled task and check that it
+  points at the GitHub repo holding this folder and has the Gmail, Google-Sheets,
+  Google-Drive, Apollo-io and Hunter connectors.
+
+
+STEP 9 - Test, then switch on
+-----------------------------
+1. Leave paused = TRUE and run the supervisor once by hand (claude.ai/code/routines >
+   the task > Run now). It should add one "paused" row to Supervisor log. That proves
+   it can open the sheet.
+2. Set paused = FALSE.
+3. Run it once more by hand on a workday. Check:
+     - a new Supervisor log row with counts
+     - new Queue rows (candidate / researched / ready)
+     - drafts in Gmail > Drafts (it only drafts; it never sends)
+4. From then on it runs by itself on its schedule (07:30-16:30 IST, Mon-Fri).
+
+
+Day-to-day
+----------
+- Stop everything:          Settings > paused = TRUE
+- Never contact someone:    add their email, domain or company to Suppression
+- Lead marked email needed: type the address into Queue column J (email) and set
+                            column K (email_source) to manual. The next run drafts it.
+- Indian drafts:            you read and send them yourself from Gmail Drafts.
+- USA/Europe drafts:        read, then STAR them; ScheduledSender sends at their morning.
